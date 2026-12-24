@@ -247,6 +247,9 @@ section[id^=kapitel]{scroll-margin-top:126px}@media(max-width:760px){section[id^
 /* Trickfilme */
 .film{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:3px solid #141414;border-radius:3px 7px 4px 6px/6px 3px 7px 4px;background:#f6d879;cursor:pointer;box-shadow:0 0 0 8px #fff}
 .kino{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;padding:30px clamp(24px,4vw,56px) 44px;background:var(--dunst)}
-.kino+section .band{margin-top:0}.gl .film{max-width:640px;margin:8px 8px 32px}
+.kino+section .band{margin-top:0}.gl .film{max-width:640px;margin:8px 0 32px;box-shadow:none}
 @media(max-width:900px){.kino{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 24px 30px;scrollbar-width:none}.kino .film{flex:0 0 min(84vw,420px);width:min(84vw,420px);scroll-snap-align:center}}
 @media print{.film{display:none}}
+
+.zwischen{display:grid;place-items:center;background:var(--dunst);padding:30px 24px 34px}.zwischen .film{max-width:640px}
+.leer .film{max-width:480px;margin:0 0 26px;box-shadow:none}

@@ -74,7 +74,7 @@ window.HENNI={
 'dinkel-schnell':['schrei','KEINE GEHZEIT! ENDLICH EIN BROT, DAS MICH VERSTEHT!','putz','Alles, was schnell geht, kann man auch später machen.'],
 'seelen':['bock','Bei uns kann man für zwei Euro eine Seele kaufen. Mit Kümmel.','sitz','Ich wurde mal gefragt, ob ich eine habe. Ich habe eine halbe gegessen.'],
 'genetztes-brot':['knet','PLATSCH! Mit nassen Händen! Das ist Matschen mit Diplom!','schreck','Nass ist bei uns ein Notfall und kein Rezept.'],
-'brezeln':['finger','Dicker Bauch, dünne Arme, viel Salz. Das ist Onkel Rolf am Strand.','platt','Dünne Arme habe ich nicht.'],
+'brezeln':['finger','Dicker Bauch, dünne Arme, viel Salz. Das ist Onkel Rolf am Strand.','platt','Ich kenne Onkel Rolf. Er liegt immer auf meinem Handtuch.'],
 'kaisersemmeln':['stur','Der Kaiser hatte ein Brötchen mit seinem Stempel. Ich habe eine Brotdose mit Pferd.','blick','Mein Stempel ist auf der frisch gewischten Treppe.'],
 'partybrot':['klau','Wer das letzte Stück nimmt, muss spülen. Ich nehme die elf davor.','kruemel','Ich nehme das letzte. Mich hat noch nie jemand ans Spülbecken gelassen.'],
 'hefezopf':['stur','Drei Stränge, rechts über Mitte, links über Mitte. Bis alle verknotet sind. Auch man selbst.','korb','Wolle funktioniert genauso.'],
@@ -116,4 +116,14 @@ window.HENNI_LEER=['bock','Hier ist nichts. Ich habe zweimal geguckt.','korb','I
 const HN={finger:'hebt den Finger',stur:'verschränkt die Arme',schrei:'schreit',bock:'langweilt sich',nase:'hält sich die Nase zu',knet:'knetet Teig',klau:'schleicht mit einem Brot davon',lach:'kugelt sich vor Lachen',voll:'hat den Mund voll'};
 // Ein Strip: Bild 1 Henni spricht, Bild 2 Socke denkt
 window.strip=([h,a,s,b],k='')=>`<figure class="strip ${k}"><div class="bild rede"><p>${a}</p><img src="bilder/comic-${h}.webp" alt="Henni ${HN[h]}." width="420" height="420"></div><div class="bild denk"><p>${b}</p><img src="bilder/socke-${s}.webp" alt="Kater Socke denkt." width="420" height="420"></div></figure>`;
+// Trickfilme: laufen stumm und nur, solange sie zu sehen sind; bei reduzierter Bewegung per Antippen
+const FILME={knet:'Henni knetet so wild, dass Socke eine Ladung Mehl abbekommt.',schlaf:'Socke schläft auf einem Brot, das langsam aufgeht.',klau:'Henni schleicht mit einem riesigen Brot davon, Socke schaut zu.'};
+window.film=k=>`<video class="film" data-film src="filme/${k}.mp4" poster="filme/${k}.jpg" width="960" height="540" muted loop playsinline preload="none" tabindex="0" aria-label="${FILME[k]} Antippen hält den Film an."></video>`;
+const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const schau=new IntersectionObserver(e=>e.forEach(x=>{const v=x.target;if(x.isIntersecting&&!ruhig&&!v.dataset.halt)v.play().catch(()=>{});else v.pause()}),{threshold:.35});
+const suchen=()=>document.querySelectorAll('[data-film]:not([data-an])').forEach(v=>{v.dataset.an=1;v.muted=true;schau.observe(v)});
+new MutationObserver(suchen).observe(document.body,{childList:true,subtree:true});
+const um=v=>{if(v.paused){delete v.dataset.halt;v.play().catch(()=>{})}else{v.dataset.halt=1;v.pause()}};
+document.addEventListener('click',e=>{const v=e.target.closest('[data-film]');if(v)um(v)});
+document.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&e.target.matches?.('[data-film]')){e.preventDefault();um(e.target)}});
 }

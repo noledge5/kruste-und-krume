@@ -243,3 +243,10 @@ section[id^=kapitel]{scroll-margin-top:126px}@media(max-width:760px){section[id^
  .reihe{display:block;padding:16px}.reihe .schild{margin:0 0 16px;max-width:none;display:block}.reihe .strip{margin:0}}
 @media print{.strip.gross{grid-column:1;grid-row:4;align-self:start;padding:0;gap:1.5mm;margin:2mm 0 0;box-shadow:none;--f:19mm}.bild{border-width:.4mm;padding:1.5mm 1.2mm 0}.strip.gross .bild p{font-size:9.6pt;padding:1mm;margin-bottom:3mm;border-width:.35mm;border-radius:2.5mm}.rede p::after,.denk p::before,.denk p::after{border-width:.35mm;scale:.6}.rede p::after{border-width:0 .35mm .35mm 0}}
 @media(max-width:760px){.titel img{width:150vw;right:-4vw}}
+
+/* Trickfilme */
+.film{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:3px solid #141414;border-radius:3px 7px 4px 6px/6px 3px 7px 4px;background:#f6d879;cursor:pointer;box-shadow:0 0 0 8px #fff}
+.kino{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;padding:30px clamp(24px,4vw,56px) 44px;background:var(--dunst)}
+.kino+section .band{margin-top:0}.gl .film{max-width:640px;margin:8px 8px 32px}
+@media(max-width:900px){.kino{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 24px 30px;scrollbar-width:none}.kino .film{flex:0 0 min(84vw,420px);width:min(84vw,420px);scroll-snap-align:center}}
+@media print{.film{display:none}}

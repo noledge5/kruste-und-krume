@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kruste und Krume</title>
+<meta name="claude:search" content="Ein deutschsprachiges Brotbackbuch als Webseite mit 90 Rezepten: 60 mit Sauerteig, 30 Klassiker. Man sucht und filtert Rezepte, rechnet Mengen um, plant Backzeiten und speichert Rezepte als gestaltetes PDF. Indigoblaue Blaudruck-Muster und große Brotfotos. Backbuch, Kochbuch, Rezeptsammlung.">
+<meta name="description" content="90 Brote zum Nachbacken: 60 mit Sauerteig, 30 Klassiker. Mit Zeitplan, Mengenrechner und Druckblatt.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14284f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314284f'/%3E%3Cpath d='M5 20c0-7 5-11 11-11s11 4 11 11c0 3-2 4-4 4H9c-2 0-4-1-4-4z' fill='%23e9b872'/%3E%3Cpath d='M12 12l-2 6M17 11l-2 7M22 13l-2 5' stroke='%237a4312' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="sprung" href="#rezepte">Zu den Rezepten</a>
+
+<header class="kopf" id="kopf">
+  <a class="marke" href="#start">Kruste und Krume</a>
+  <nav aria-label="Hauptmenü">
+    <a href="#rezepte">Rezepte</a>
+    <a href="#grundlagen">Sauerteig</a>
+    <a href="#gemerkt" id="nav-merk">Gemerkt</a>
+  </nav>
+</header>
+
+<main id="start">
+  <section class="titel">
+    <img src="bilder/titel.jpg" width="1800" height="1201" alt="Großer Sauerteiglaib mit aufgerissener Kruste auf blauem Leinen, daneben ein Glas Sauerteig">
+    <div class="titeltext">
+      <h1>Kruste<br>und Krume</h1>
+      <p>90 Brote zum Nachbacken: 60 mit Sauerteig und 30 Klassiker, die jeder kennt.</p>
+      <div class="knoepfe">
+        <a class="knopf hell" href="#rezepte">Rezept aussuchen</a>
+        <a class="knopf rand" href="#grundlagen">Sauerteig ansetzen</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="rezepte" class="auswahl" aria-label="Rezeptauswahl">
+    <div class="filter" id="filter">
+      <label class="suche"><svg class="i"><use href="#i-lupe"/></svg><span class="weg">Rezept oder Zutat suchen</span>
+        <input id="suche" type="search" placeholder="Rezept oder Zutat, z. B. Walnuss" autocomplete="off"></label>
+      <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+    </div>
+    <p class="treffer" id="treffer" aria-live="polite"></p>
+    <div id="liste"></div>
+  </section>
+</main>
+
+<article id="rezept" hidden></article>
+<article id="grundlagen-seite" hidden></article>
+
+<footer class="fuss">
+  <div>
+    <p class="fussmarke">Kruste und Krume</p>
+    <p>Eigenständig formulierte Rezepte. Zeiten und Temperaturen sind Richtwerte: Mehl, Raumwärme und Ofen haben immer mit das Sagen.</p>
+    <p>Die Fotos sind KI-generierte Beispielbilder. Dein Brot darf anders aussehen.</p>
+  </div>
+</footer>
+<div class="meldung" id="meldung" role="status"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="symbole"></defs></svg>
+<script src="rezepte.js"></script>
+<script src="symbole.js"></script>
+<script src="pdf.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

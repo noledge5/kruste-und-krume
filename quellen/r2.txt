@@ -1,0 +1,514 @@
+== roggen
+# roggenmischbrot | Roggenmischbrot | 1 | 1 Laib, etwa 1 kg | 25 | 250 °C | Roggen, Weizen
+> Das klassische deutsche Alltagsbrot: 60 Teile Roggen, 40 Teile Weizen.
+@ Sauerteig
+20 g Roggen-Anstellgut
+200 g Roggenmehl Type 1150
+200 g Wasser, lauwarm
+@ Hauptteig
+150 g Roggenmehl Type 1150
+230 g Weizenmehl Type 1050
+200 g Wasser
+12 g Salz
+- Sauerteig ansetzen | 780 | Verrühren, mit etwas Mehl bestreuen und abgedeckt bei etwa 25 °C reifen lassen. Zeigt das Mehl oben Risse, ist er so weit.
+- Teig kneten | 15 | Alles 8 Minuten langsam vermengen. Roggenteig klebt, das gehört so.
+- Teigruhe | 30 | Abgedeckt entspannen lassen.
+- Formen | 10 | Auf bemehlter Fläche mit wenig Druck rund wirken und ins bemehlte Körbchen legen.
+- Stückgare | 75 | Gehen lassen, bis das Mehl oben leichte Risse bekommt. Ofen auf 250 °C aufheizen.
+- Backen | 55 | Einschießen und schwaden. 10 Minuten bei 250 °C, dann 45 Minuten bei 200 °C backen.
+! Roggenbrote erst nach mindestens sechs Stunden anschneiden.
+
+# reines-roggen | Reines Roggenbrot | 2 | 1 Laib, etwa 1 kg | 25 | 250 °C | Roggen
+> Hundert Prozent Roggen, dichte Krume, aufgerissene Kruste und viel Tiefe.
+@ Sauerteig
+25 g Roggen-Anstellgut
+230 g Roggenmehl Type 1150
+230 g Wasser, lauwarm
+@ Hauptteig
+350 g Roggenmehl Type 1150
+240 g Wasser, warm
+12 g Salz
+10 g Rübensirup
+- Sauerteig ansetzen | 840 | Verrühren und bei 25 bis 28 °C reifen lassen. Er soll kräftig duften und voller Bläschen sein.
+- Teig mischen | 10 | Alles 5 Minuten zu einem zähen Teig rühren. Roggen muss man nicht auskneten.
+- Teigruhe | 30 | Abgedeckt stehen lassen.
+- Formen | 10 | Mit nassen Händen zu einer Kugel streichen und ins kräftig bemehlte Körbchen setzen.
+- Stückgare | 90 | Warm gehen lassen. Ofen mit Stein auf 250 °C aufheizen.
+- Backen | 60 | Stürzen und nicht einschneiden. 15 Minuten bei 250 °C, dann 45 Minuten bei 195 °C. Kerntemperatur: 98 °C.
+! Am zweiten Tag schmeckt es besser als am ersten.
+
+# roggen-saaten | Roggenvollkorn mit Saaten | 1 | 1 Kasten (30 cm) | 25 | 230 °C | Roggen, Vollkorn
+> Mit viel Biss und einer Krume, die eine Woche lang saftig bleibt.
+@ Sauerteig
+25 g Roggen-Anstellgut
+200 g Roggenvollkornmehl
+200 g Wasser, lauwarm
+@ Quellstück
+60 g Sonnenblumenkerne
+50 g Leinsamen
+40 g Kürbiskerne
+13 g Salz
+180 g Wasser, heiß
+@ Hauptteig
+300 g Roggenvollkornmehl
+180 g Wasser, warm
+20 g Rübensirup
+- Sauerteig und Quellstück ansetzen | 840 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen.
+- Teig rühren | 15 | Alles 8 Minuten langsam vermengen, bis ein zäher Brei entsteht.
+- Teigruhe | 30 | Abgedeckt stehen lassen.
+- Einfüllen | 10 | In die gefettete Kastenform füllen, mit nassem Löffel glätten und mit Kernen bestreuen.
+- Stückgare | 90 | Warm gehen lassen, bis kleine Löcher in der Oberfläche erscheinen. Ofen auf 230 °C aufheizen.
+- Backen | 75 | 15 Minuten bei 230 °C, dann 60 Minuten bei 180 °C. Die letzten 10 Minuten ohne Form backen.
+! In ein Tuch gewickelt einen Tag ruhen lassen, dann in dünne Scheiben schneiden.
+
+# schwarzbrot | Schwarzbrot | 3 | 1 Kasten (30 cm) | 35 | 180 °C | Roggen, Vollkorn
+> Dunkel, feucht und leicht süß. Die Farbe kommt aus der langen Backzeit.
+@ Sauerteig
+25 g Roggen-Anstellgut
+200 g Roggenvollkornmehl
+200 g Wasser, lauwarm
+@ Quellstück
+200 g Roggenschrot, mittel
+50 g Altbrot, geröstet und gerieben
+13 g Salz
+330 g Wasser, heiß
+@ Hauptteig
+150 g Roggenvollkornmehl
+60 g Rübensirup
+50 g Sonnenblumenkerne
+- Sauerteig und Quellstück ansetzen | 900 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen.
+- Teig rühren | 25 | Alles 15 Minuten sehr langsam rühren. Der Teig ist schwer und klebrig.
+- Teigruhe | 30 | Abgedeckt stehen lassen.
+- Einfüllen | 10 | In die gefettete, mit Schrot ausgestreute Form drücken und glatt streichen.
+- Stückgare | 90 | Warm gehen lassen, bis der Teig ein Viertel zugelegt hat. Ofen auf 180 °C aufheizen.
+- Backen | 180 | Form mit Alufolie dicht verschließen. Eine Stunde bei 180 °C, dann zwei Stunden bei 140 °C backen.
+- Auskühlen | 1440 | Aus der Form nehmen, in ein Tuch wickeln und einen ganzen Tag ruhen lassen.
+! Wer ein altes Brot übrig hat: Die gerösteten Brösel geben Farbe und Malznoten.
+
+# bauernlaib | Bauernlaib mit Brotgewürz | 2 | 1 Laib, etwa 1,3 kg | 30 | 250 °C | Roggen, Weizen
+> Groß, rund und nach Kümmel, Fenchel und Koriander duftend.
+@ Sauerteig
+20 g Roggen-Anstellgut
+220 g Roggenmehl Type 1150
+220 g Wasser, lauwarm
+@ Hauptteig
+200 g Roggenmehl Type 1150
+330 g Weizenmehl Type 1050
+300 g Wasser
+15 g Salz
+2 TL Brotgewürz (Kümmel, Fenchel, Koriander)
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt bei etwa 25 °C reifen lassen, bis sich die Oberfläche zu senken beginnt.
+- Teig kneten | 15 | Brotgewürz im Mörser grob zerstoßen. Alles 8 Minuten langsam kneten.
+- Teigruhe | 45 | Abgedeckt ruhen lassen.
+- Formen | 10 | Rund wirken und mit dem Schluss nach oben in ein großes, bemehltes Körbchen mit Rillen setzen.
+- Stückgare | 80 | Gehen lassen. Ofen mit Stein auf 250 °C aufheizen.
+- Backen | 65 | Mit Dampf 15 Minuten bei 250 °C, dann 50 Minuten bei 200 °C backen. {klopf}
+! Die Rillen vom Körbchen bleiben scharf, wenn du es mit Roggenmehl oder Kartoffelstärke ausstaubst.
+
+# malzbierbrot | Malzbierbrot | 1 | 1 Laib, etwa 1 kg | 25 | 240 °C | Roggen, Weizen
+> Malzbier statt Wasser: dunkle Kruste, runde Süße, wenig Aufwand.
+@ Sauerteig
+20 g Roggen-Anstellgut
+150 g Roggenmehl Type 1150
+150 g Wasser, lauwarm
+@ Hauptteig
+100 g Roggenmehl Type 1150
+330 g Weizenmehl Type 1050
+260 g Malzbier, zimmerwarm
+12 g Salz
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig kneten | 15 | Malzbier in einer Schüssel ausschäumen lassen. Alles 8 Minuten langsam kneten.
+- Stockgare | 60 | Abgedeckt ruhen lassen.
+- Formen | 10 | Länglich formen und ins bemehlte Körbchen legen.
+- Stückgare | 75 | Gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 55 | Mit Malzbier bestreichen und längs einschneiden. 10 Minuten bei 240 °C, dann 45 Minuten bei 195 °C backen.
+! Direkt nach dem Backen noch einmal mit Malzbier abstreichen, das gibt Glanz.
+
+# zwiebelkruste | Zwiebelkruste | 2 | 1 Laib, etwa 1 kg | 40 | 240 °C | Roggen, Weizen
+> Langsam gebräunte Zwiebeln im Teig und obendrauf.
+@ Sauerteig
+20 g Roggen-Anstellgut
+150 g Roggenmehl Type 1150
+150 g Wasser, lauwarm
+@ Hauptteig
+80 g Roggenmehl Type 1150
+320 g Weizenmehl Type 1050
+210 g Wasser
+12 g Salz
+3 Zwiebeln
+20 g Butterschmalz
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Zwiebeln bräunen | 35 | Zwiebeln in Ringe schneiden und im Butterschmalz bei mittlerer Hitze goldbraun braten. Ganz abkühlen lassen.
+- Teig kneten | 15 | Alles mit zwei Dritteln der Zwiebeln 8 Minuten langsam kneten.
+- Stockgare | 60 | Abgedeckt ruhen lassen.
+- Formen | 10 | Rund formen, auf Backpapier setzen und die restlichen Zwiebeln leicht andrücken.
+- Stückgare | 70 | Abgedeckt gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 55 | 10 Minuten bei 240 °C mit Dampf, dann 45 Minuten bei 195 °C backen.
+! Werden die Zwiebeln oben zu dunkel, nach 30 Minuten mit Backpapier abdecken.
+
+# paarlbrot | Vinschger Paarl | 2 | 5 Paare | 30 | 230 °C | Roggen, Weizen
+> Zwei flache Fladen, die beim Backen zusammenwachsen. Gewürzt wie in Südtirol.
+@ Sauerteig
+20 g Roggen-Anstellgut
+180 g Roggenmehl Type 1150
+180 g Wasser, lauwarm
+@ Hauptteig
+200 g Roggenmehl Type 1150
+160 g Weizenmehl Type 1050
+280 g Wasser, warm
+11 g Salz
+1 TL Kümmel
+1 TL Fenchelsamen
+1 TL Schabzigerklee
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig rühren | 15 | Gewürze grob mörsern. Alles 6 Minuten zu einem weichen, klebrigen Teig rühren.
+- Teigruhe | 60 | Abgedeckt stehen lassen.
+- Paare formen | 20 | Mit nassen Händen zehn Stücke abnehmen, in Roggenmehl flach drücken und je zwei aneinander aufs Blech legen.
+- Stückgare | 50 | Gehen lassen, bis die Oberfläche Risse zeigt. Ofen auf 230 °C aufheizen.
+- Backen | 28 | Mit Dampf 8 Minuten bei 230 °C, dann 20 Minuten bei 210 °C backen.
+! Schabzigerklee heißt auch Brotklee. Ohne ihn fehlt der typische Duft, das Brot gelingt trotzdem.
+
+# hausbrot | Hausbrot vom Blech | 1 | 2 Laibe zu je 700 g | 30 | 240 °C | Roggen, Weizen
+> Zwei auf einmal: ein Laib für heute, einer fürs Gefrierfach.
+@ Sauerteig
+25 g Roggen-Anstellgut
+250 g Roggenmehl Type 1150
+250 g Wasser, lauwarm
+@ Hauptteig
+200 g Roggenmehl Type 1150
+400 g Weizenmehl Type 1050
+330 g Wasser
+17 g Salz
+1 TL Kümmel, gemahlen
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig kneten | 15 | Alles 8 Minuten langsam kneten.
+- Teigruhe | 45 | Abgedeckt ruhen lassen.
+- Formen | 15 | Teig halbieren, beide Stücke länglich formen und nebeneinander auf ein Blech legen. Mit Mehl bestäuben.
+- Stückgare | 70 | Abgedeckt gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 50 | Zweimal quer einschneiden. 10 Minuten bei 240 °C mit Dampf, dann 40 Minuten bei 200 °C backen.
+! Ganz auskühlen lassen, bevor der zweite Laib ins Gefrierfach kommt.
+
+# rugbrod | Rugbrød | 2 | 1 Kasten (30 cm) | 25 | 200 °C | Roggen, Vollkorn
+> Die dänische Unterlage fürs Smørrebrød: kompakt, körnig, dünn geschnitten.
+@ Sauerteig
+25 g Roggen-Anstellgut
+180 g Roggenvollkornmehl
+180 g Wasser, lauwarm
+@ Quellstück
+180 g Roggenschrot, grob
+80 g Leinsamen
+60 g Sonnenblumenkerne
+13 g Salz
+300 g Wasser, heiß
+@ Hauptteig
+200 g Roggenvollkornmehl
+160 g dunkles Bier
+30 g Rübensirup
+- Sauerteig und Quellstück ansetzen | 840 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen.
+- Teig rühren | 15 | Alles 8 Minuten vermengen. Der Teig sieht eher wie Mörtel aus, das ist richtig.
+- Einfüllen | 10 | In die gefettete Form geben, glätten und mehrmals mit einem Holzstäbchen einstechen.
+- Stückgare | 120 | Warm gehen lassen. Ofen auf 200 °C aufheizen.
+- Backen | 80 | 20 Minuten bei 200 °C, dann 60 Minuten bei 170 °C. Kerntemperatur: 98 °C.
+- Auskühlen | 1440 | In ein Tuch gewickelt einen Tag ruhen lassen.
+! Statt Bier geht auch Buttermilch, dann wird das Brot etwas heller.
+
+# speckbrot | Speckbrot | 2 | 1 Laib, etwa 1,1 kg | 35 | 240 °C | Roggen, Weizen
+> Kräftig genug, um nur mit Butter gegessen zu werden.
+@ Sauerteig
+20 g Roggen-Anstellgut
+150 g Roggenmehl Type 1150
+150 g Wasser, lauwarm
+@ Hauptteig
+100 g Roggenmehl Type 1150
+320 g Weizenmehl Type 1050
+230 g Wasser
+9 g Salz
+150 g geräucherter Speck, gewürfelt
+1 TL Kümmel
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Speck auslassen | 20 | Speckwürfel in der Pfanne knusprig braten und auf Küchenpapier abkühlen lassen.
+- Teig kneten | 15 | Alles außer dem Speck 7 Minuten langsam kneten, den Speck zuletzt kurz unterheben.
+- Stockgare | 60 | Abgedeckt ruhen lassen.
+- Formen | 10 | Rund formen und ins bemehlte Körbchen legen.
+- Stückgare | 70 | Gehen lassen. Topf auf 240 °C aufheizen.
+- Backen | 50 | 25 Minuten mit Deckel bei 240 °C, dann 25 Minuten offen bei 200 °C backen.
+! Ein Teil des ausgelassenen Fetts darf statt Wasser mit in den Teig.
+
+# altbrotkruste | Altbrotkruste | 2 | 1 Laib, etwa 1 kg | 30 | 250 °C | Roggen, Weizen
+> Brot von gestern macht das Brot von morgen saftiger und aromatischer.
+@ Sauerteig
+20 g Roggen-Anstellgut
+140 g Roggenmehl Type 1150
+140 g Wasser, lauwarm
+@ Quellstück
+70 g Altbrot, gewürfelt und geröstet
+12 g Salz
+160 g Wasser, heiß
+@ Hauptteig
+60 g Roggenmehl Type 1150
+320 g Weizenmehl Type 1050
+170 g Wasser
+- Sauerteig und Quellstück ansetzen | 780 | Beides getrennt ansetzen und abgedeckt über Nacht stehen lassen. Das Quellstück am Morgen fein zerdrücken.
+- Teig kneten | 15 | Alles 8 Minuten langsam kneten.
+- Stockgare | 90 | Abgedeckt ruhen lassen, nach 45 Minuten falten.
+- Formen | 10 | Rund formen und mit der Naht nach oben ins bemehlte Körbchen legen.
+- Stückgare | 75 | Gehen lassen. Topf auf 250 °C aufheizen.
+- Backen | 50 | Rautenförmig einschneiden. 25 Minuten mit Deckel bei 250 °C, dann 25 Minuten offen bei 210 °C backen.
+! Nur trockenes, sauberes Altbrot verwenden, niemals schimmliges.
+
+# sechskornbrot | Sechskornbrot | 1 | 1 Laib, etwa 1,1 kg | 30 | 240 °C | Roggen, Weizen
+> Sechs Sorten Saaten und Flocken, die über Nacht weich quellen.
+@ Sauerteig
+20 g Roggen-Anstellgut
+130 g Roggenmehl Type 1150
+130 g Wasser, lauwarm
+@ Quellstück
+30 g Haferflocken
+30 g Leinsamen
+30 g Sonnenblumenkerne
+30 g Kürbiskerne
+20 g Sesam
+20 g Hirse
+12 g Salz
+180 g Wasser, heiß
+@ Hauptteig
+70 g Roggenmehl Type 1150
+320 g Weizenmehl Type 1050
+150 g Wasser
+@ Außen
+50 g gemischte Saaten
+- Sauerteig und Quellstück ansetzen | 780 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen.
+- Teig kneten | 15 | Alles 8 Minuten langsam kneten.
+- Stockgare | 75 | Abgedeckt ruhen lassen.
+- Formen und wälzen | 15 | Länglich formen, anfeuchten, in Saaten rollen und ins Körbchen oder in eine Kastenform legen.
+- Stückgare | 75 | Gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 55 | 10 Minuten bei 240 °C mit Dampf, dann 45 Minuten bei 200 °C backen.
+! Die Mischung darf wechseln, solange das Gesamtgewicht der Saaten gleich bleibt.
+
+== klein
+# sonntagsbroetchen | Sonntagsbrötchen | 2 | 9 Stück | 35 | 230 °C | Weizen
+> Abends formen, morgens backen. Mit rescher Kruste und wattiger Mitte.
+@ Sauerteig
+20 g Weizen-Anstellgut
+80 g Weizenmehl Type 550
+80 g Wasser, lauwarm
+@ Hauptteig
+420 g Weizenmehl Type 550
+230 g Wasser
+10 g Salz
+10 g Butter
+5 g Backmalz oder Honig
+- Sauerteig ansetzen | 360 | Warm reifen lassen und verwenden, sobald er sich verdoppelt hat.
+- Teig kneten | 15 | Alles 5 Minuten langsam und 5 Minuten schneller kneten, bis der Teig glatt ist.
+- Stockgare | 180 | Abgedeckt ruhen lassen, nach einer Stunde falten.
+- Formen | 20 | In neun Stücke teilen, rund schleifen, kurz entspannen lassen und leicht länglich rollen. Mit der Naht nach unten in ein bemehltes Tuch legen.
+- Kalt reifen | 600 | Abgedeckt in den Kühlschrank stellen.
+- Akklimatisieren | 45 | Aus dem Kühlschrank nehmen. Ofen auf 230 °C aufheizen.
+- Backen | 20 | Längs einschneiden und mit viel Dampf goldbraun backen.
+! Kurz vor Schluss die Tür öffnen, damit der Dampf abzieht. So splittert die Kruste.
+
+# roggenknauzen | Roggenknauzen | 1 | 8 Stück | 25 | 240 °C | Roggen, Weizen
+> Grob abgestochen statt geformt. Außen rau, innen feucht.
+@ Sauerteig
+20 g Roggen-Anstellgut
+150 g Roggenmehl Type 1150
+150 g Wasser, lauwarm
+@ Hauptteig
+100 g Roggenmehl Type 1150
+250 g Weizenmehl Type 1050
+200 g Wasser
+10 g Salz
+1/2 TL Kümmel, gemahlen
+- Sauerteig ansetzen | 780 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig kneten | 15 | Alles 8 Minuten langsam kneten.
+- Stockgare | 120 | Abgedeckt ruhen lassen.
+- Abstechen | 10 | Teig auf Roggenmehl kippen und mit der Teigkarte acht Stücke abstechen. Auf ein Blech legen.
+- Stückgare | 40 | Gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 24 | Mit Dampf 10 Minuten bei 240 °C, dann 14 Minuten bei 220 °C backen.
+! Die Stücke möglichst nicht mehr anfassen. Die raue Oberfläche wird besonders knusprig.
+
+# kuerbiskernbroetchen | Kürbiskernbrötchen | 2 | 9 Stück | 30 | 230 °C | Dinkel
+> Mit grüner Kernkruste. Ein Klassiker im Frühstückskorb.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+80 g Dinkelmehl Type 630
+80 g Wasser, lauwarm
+@ Hauptteig
+400 g Dinkelmehl Type 1050
+210 g Wasser
+10 g Salz
+10 g Honig
+15 g Butter
+60 g Kürbiskerne
+@ Außen
+60 g Kürbiskerne
+- Sauerteig ansetzen | 360 | Verrühren und warm reifen lassen. {reif}
+- Teig kneten | 15 | Alles 7 Minuten langsam kneten, die Kerne zuletzt zugeben.
+- Stockgare | 180 | Abgedeckt ruhen lassen, einmal falten.
+- Formen | 20 | In neun Stücke teilen, rund schleifen, anfeuchten und mit der Oberseite in Kerne drücken.
+- Stückgare | 90 | Gehen lassen. Ofen auf 230 °C aufheizen.
+- Backen | 22 | Mit Dampf backen, bis die Brötchen goldbraun sind.
+! Kerne vor dem Andrücken kurz in Wasser legen, dann verbrennen sie nicht.
+
+# vollkornbroetchen | Vollkornbrötchen | 1 | 10 Stück | 25 | 230 °C | Weizen, Vollkorn
+> Satt machend, aber nicht schwer. Das Quellenlassen macht den Unterschied.
+@ Sauerteig
+20 g Weizen-Anstellgut
+100 g Weizenvollkornmehl
+100 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenvollkornmehl
+270 g Wasser
+10 g Salz
+15 g Honig
+20 g Rapsöl
+@ Außen
+30 g Haferflocken
+- Sauerteig ansetzen | 420 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 45 | Mehl und Wasser mischen, 30 Minuten quellen lassen. Übrige Zutaten zugeben und 8 Minuten kneten.
+- Stockgare | 180 | Abgedeckt ruhen lassen, einmal falten.
+- Formen | 20 | In zehn Stücke teilen, rund schleifen, anfeuchten und in Flocken tauchen.
+- Stückgare | 80 | Gehen lassen. Ofen auf 230 °C aufheizen.
+- Backen | 22 | Mit Dampf 8 Minuten bei 230 °C, dann 14 Minuten bei 210 °C backen.
+! Eingefroren und bei 180 °C fünf Minuten aufgebacken schmecken sie wie frisch.
+
+# laugenstangen | Laugenstangen | 2 | 8 Stück | 40 | 210 °C | Weizen
+> Mit Hausnatron gelingt die Lauge in jeder Küche.
+@ Sauerteig
+20 g Weizen-Anstellgut
+80 g Weizenmehl Type 550
+80 g Wasser, lauwarm
+@ Hauptteig
+420 g Weizenmehl Type 550
+200 g Wasser
+30 g Butter
+10 g Salz
+@ Lauge
+1000 g Wasser
+40 g Natron
+@ Belag
+1 EL grobes Salz
+- Sauerteig ansetzen | 360 | Warm reifen lassen und verwenden, sobald er sich verdoppelt hat.
+- Teig kneten | 15 | Alles 10 Minuten zu einem festen, glatten Teig kneten.
+- Stockgare | 150 | Abgedeckt ruhen lassen.
+- Formen | 20 | In acht Stücke teilen, flach drücken und straff zu Stangen aufrollen.
+- Stückgare | 60 | Gehen lassen, dann 20 Minuten offen kühl stellen, damit sich eine Haut bildet. Ofen auf 210 °C aufheizen.
+- Laugen | 15 | Wasser in einem hohen Topf aufkochen und das Natron löffelweise zugeben, es schäumt stark. Stangen einzeln 30 Sekunden eintauchen.
+- Backen | 20 | Auf Backpapier legen, einschneiden, mit Salz bestreuen und kräftig braun backen.
+! Kein Aluminium verwenden: weder Topf noch Blech. Lauge greift es an.
+
+# milchbroetchen | Milchbrötchen | 1 | 10 Stück | 30 | 180 °C | Weizen
+> Weich, glänzend und leicht süß. Halten sich zwei Tage in der Dose.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+180 g Milch
+60 g Butter, weich
+50 g Zucker
+1 Ei
+8 g Salz
+@ Zum Bestreichen
+1 Eigelb
+2 EL Milch
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden.
+- Teig kneten | 20 | Alles außer der Butter 6 Minuten kneten. Butter zugeben und kneten, bis der Teig glänzt.
+- Stockgare | 240 | Warm und abgedeckt ruhen lassen.
+- Formen | 20 | In zehn Stücke teilen und straff rund schleifen. Mit Abstand aufs Blech setzen.
+- Stückgare | 150 | Warm gehen lassen, bis sie deutlich praller sind. Ofen auf 180 °C aufheizen.
+- Backen | 18 | Mit Eigelb und Milch bestreichen und goldgelb backen.
+! Süße Sauerteige brauchen Geduld. Lieber eine halbe Stunde länger gehen lassen als zu kurz.
+
+# kaesestangen | Käsestangen | 1 | 10 Stück | 25 | 210 °C | Weizen
+> Verdreht, knusprig und verschwinden auf jedem Buffet zuerst.
+@ Sauerteig
+20 g Weizen-Anstellgut
+70 g Weizenmehl Type 550
+70 g Wasser, lauwarm
+@ Hauptteig
+380 g Weizenmehl Type 550
+190 g Wasser
+30 g Olivenöl
+8 g Salz
+@ Füllung
+180 g Bergkäse, gerieben
+1 TL Paprikapulver, edelsüß
+2 EL Sesam
+- Sauerteig ansetzen | 360 | Warm reifen lassen und verwenden, sobald er sich verdoppelt hat.
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 180 | Abgedeckt ruhen lassen.
+- Formen | 20 | Teig zu einem Rechteck ausrollen, eine Hälfte mit Käse und Paprika bestreuen, zuklappen und andrücken. In zehn Streifen schneiden und verdrehen.
+- Stückgare | 45 | Auf dem Blech gehen lassen. Ofen auf 210 °C aufheizen.
+- Backen | 20 | Mit restlichem Käse und Sesam bestreuen und goldbraun backen.
+! Warm sind sie am besten. Aufbacken geht in drei Minuten bei 200 °C.
+
+# wurzelstangen | Wurzelstangen | 2 | 4 Stück | 25 | 250 °C | Weizen, Roggen
+> Weicher Teig, zweimal gedreht. Das Aussehen erledigt sich von selbst.
+@ Sauerteig
+20 g Weizen-Anstellgut
+70 g Weizenmehl Type 1050
+70 g Wasser, lauwarm
+@ Hauptteig
+380 g Weizenmehl Type 550
+50 g Roggenmehl Type 1150
+310 g Wasser
+11 g Salz
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 20 | Alles 10 Minuten kneten, bis der weiche Teig elastisch ist.
+- Dehnen und falten | 150 | Dreimal im Abstand von 30 Minuten falten, dann ruhen lassen.
+- Kalt reifen | 720 | Abgedeckt in den Kühlschrank stellen.
+- Drehen | 10 | Teig auf Mehl kippen, in vier Streifen teilen, jeden zweimal um sich selbst drehen und aufs Blech legen.
+- Stückgare | 40 | Kurz ruhen lassen. Ofen auf 250 °C aufheizen.
+- Backen | 25 | Mit Dampf 10 Minuten bei 250 °C, dann 15 Minuten bei 220 °C kräftig ausbacken.
+! In die Streifen passen vor dem Drehen auch getrocknete Tomaten oder Röstzwiebeln.
+
+# burger-buns | Burger-Buns | 2 | 8 Stück | 35 | 185 °C | Weizen
+> Weich genug zum Zubeißen und stabil genug für die Soße.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+160 g Milch
+1 Ei
+60 g Butter, weich
+25 g Zucker
+9 g Salz
+@ Zum Bestreichen
+1 Eigelb
+1 EL Milch
+2 EL Sesam
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden.
+- Teig kneten | 20 | Alles außer der Butter 6 Minuten kneten, Butter zugeben und weitere 8 Minuten kneten.
+- Stockgare | 210 | Warm und abgedeckt ruhen lassen.
+- Formen | 20 | In acht Stücke teilen, straff rund schleifen und auf dem Blech etwas flach drücken.
+- Stückgare | 150 | Warm gehen lassen, bis sie fast doppelt so groß sind. Ofen auf 185 °C aufheizen.
+- Backen | 18 | Bestreichen, mit Sesam bestreuen und goldbraun backen.
+! Schnittflächen vor dem Belegen in der Pfanne kurz anrösten.
+
+# sauerteig-pizza | Pizza mit Sauerteig | 2 | 4 Pizzen | 35 | 250 °C | Weizen
+> Zwei Tage im Kühlschrank, sieben Minuten im Ofen.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 550
+60 g Wasser, lauwarm
+@ Hauptteig
+560 g Pizzamehl Tipo 00
+360 g Wasser
+16 g Salz
+10 g Olivenöl
+@ Belag
+400 g passierte Tomaten
+250 g Mozzarella
+1 Bund Basilikum
+- Sauerteig ansetzen | 360 | Warm reifen lassen und verwenden, sobald er sich verdoppelt hat.
+- Teig kneten | 20 | Alles 10 Minuten glatt kneten.
+- Stockgare | 120 | Abgedeckt ruhen lassen.
+- Teiglinge formen | 15 | In vier Stücke teilen, zu straffen Kugeln formen und in eine geölte Dose setzen.
+- Kalt reifen | 2160 | 36 Stunden in den Kühlschrank stellen.
+- Akklimatisieren | 150 | Zwei bis drei Stunden vor dem Backen herausnehmen. Stein oder Blech im Ofen auf höchster Stufe aufheizen.
+- Backen | 28 | Teig von innen nach außen flach drücken, dünn belegen und jede Pizza etwa 7 Minuten backen.
+! Den Rand nicht drücken. Dort sitzt die Luft, die ihn aufgehen lässt.

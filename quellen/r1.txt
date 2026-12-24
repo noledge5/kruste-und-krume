@@ -1,0 +1,464 @@
+== weizen
+# topfbrot | Topfbrot über Nacht | 1 | 1 Laib, etwa 850 g | 30 | 250 °C | Weizen
+> Das Brot für den Anfang: wenig Arbeit, viel Kruste, und der Topf erledigt den Dampf.
+@ Sauerteig
+20 g Weizen-Anstellgut
+50 g Weizenmehl Type 550
+50 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+50 g Weizenvollkornmehl
+310 g Wasser
+10 g Salz
+- Sauerteig ansetzen | 480 | Alles verrühren und abgedeckt bei Raumtemperatur stehen lassen. {reif}
+- Teig mischen | 40 | Mehle, Wasser und Sauerteig grob vermengen und 30 Minuten quellen lassen. Dann das Salz einkneten, bis es sich gelöst hat.
+- Dehnen und falten | 300 | {df}
+- Formen | 15 | Auf wenig Mehl zu einer straffen Kugel ziehen und mit der Naht nach oben in ein bemehltes Gärkörbchen legen.
+- Kalt reifen | 720 | Abgedeckt in den Kühlschrank stellen. In den letzten 45 Minuten den Topf mit Deckel bei 250 °C Ober-/Unterhitze aufheizen.
+- Backen | 45 | Brot auf Backpapier stürzen, einmal tief einschneiden und in den heißen Topf setzen. 25 Minuten mit Deckel bei 250 °C, dann 20 Minuten ohne Deckel bei 220 °C backen.
+! Direkt aus dem Kühlschrank lässt sich der Teig am saubersten einschneiden.
+
+# helles-landbrot | Helles Landbrot | 2 | 1 Laib, etwa 900 g | 40 | 250 °C | Weizen, Roggen
+> Lockere Krume, dünne Kruste und ein Löffel Roggen für den Geschmack.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 550
+60 g Wasser, lauwarm
+@ Hauptteig
+380 g Weizenmehl Type 550
+60 g Roggenmehl Type 1150
+310 g Wasser
+10 g Salz
+5 g Honig
+- Sauerteig ansetzen | 480 | Zutaten verrühren und warm stellen, am besten bei 24 bis 26 °C. {reif}
+- Teig kneten | 45 | Mehle und Wasser mischen, 30 Minuten stehen lassen. Sauerteig, Honig und Salz zugeben und 8 Minuten langsam kneten, bis der Teig glatt ist.
+- Dehnen und falten | 270 | {df}
+- Formen | 15 | Locker rund wirken, 10 Minuten entspannen lassen, dann straff formen und ins bemehlte Gärkörbchen setzen.
+- Stückgare | 90 | Bei Raumtemperatur ruhen lassen. Rechtzeitig den Ofen mit Blech oder Stein auf 250 °C aufheizen.
+- Backen | 45 | Einschneiden, einschießen und kräftig schwaden. Nach 10 Minuten den Dampf ablassen, auf 210 °C senken und 35 Minuten fertig backen.
+! Fingerprobe: Kommt die Delle langsam und nicht ganz zurück, darf das Brot in den Ofen.
+
+# vollkornkasten | Weizenvollkorn im Kasten | 1 | 1 Kasten (30 cm) | 25 | 230 °C | Weizen, Vollkorn
+> Saftig, mild und ohne Formen. Genau richtig fürs Pausenbrot.
+@ Sauerteig
+20 g Weizen-Anstellgut
+100 g Weizenvollkornmehl
+100 g Wasser, lauwarm
+@ Hauptteig
+450 g Weizenvollkornmehl
+350 g Wasser
+11 g Salz
+20 g Honig
+20 g Sonnenblumenöl
+40 g Sonnenblumenkerne
+- Sauerteig ansetzen | 480 | Verrühren und abgedeckt reifen lassen. {reif}
+- Teig kneten | 50 | Mehl und Wasser mischen und 30 Minuten quellen lassen. Übrige Zutaten zugeben und 10 Minuten langsam kneten. Der Teig bleibt weich und etwas klebrig.
+- Stockgare | 150 | Abgedeckt ruhen lassen, nach einer Stunde einmal falten.
+- In die Form geben | 10 | Mit nassen Händen länglich formen, in die gefettete Kastenform legen und mit ein paar Kernen bestreuen.
+- Stückgare | 120 | Gehen lassen, bis der Teig knapp unter dem Rand steht. Ofen auf 230 °C aufheizen.
+- Backen | 50 | 10 Minuten bei 230 °C mit Dampf, dann 40 Minuten bei 190 °C. Die letzten 5 Minuten ohne Form backen.
+! Erst am nächsten Tag anschneiden, dann hat sich das Wasser in der Krume verteilt.
+
+# krustenbrot | Krustenbrot | 2 | 1 Laib, etwa 1 kg | 40 | 250 °C | Weizen, Roggen
+> Rau aufgerissen, kräftig ausgebacken. Ganz ohne Einschneiden, die Naht macht das Muster.
+@ Sauerteig
+15 g Roggen-Anstellgut
+120 g Roggenmehl Type 1150
+120 g Wasser, lauwarm
+@ Hauptteig
+420 g Weizenmehl Type 1050
+40 g Roggenmehl Type 1150
+280 g Wasser
+11 g Salz
+- Sauerteig ansetzen | 720 | Verrühren und bei etwa 26 °C reifen lassen, bis die Oberfläche Risse zeigt und es angenehm säuerlich riecht.
+- Teig kneten | 20 | Alle Zutaten 6 Minuten langsam und 4 Minuten etwas schneller kneten.
+- Stockgare | 150 | Abgedeckt ruhen lassen und nach 45 und 90 Minuten je einmal falten.
+- Formen | 15 | Rund wirken. Den Schluss kräftig in Roggenmehl drücken und mit dieser Seite nach unten ins Gärkörbchen legen.
+- Stückgare | 75 | Bei Raumtemperatur gehen lassen, dabei den Ofen mit Stein auf 250 °C aufheizen.
+- Backen | 50 | Stürzen, sodass die Naht oben liegt, und zwei Minuten warten, bis sie sich öffnet. Mit Dampf 12 Minuten bei 250 °C, dann 38 Minuten bei 210 °C backen.
+! Für eine besonders rösche Kruste die Ofentür in den letzten 5 Minuten einen Spalt öffnen.
+
+# sesamlaib | Sesamlaib | 2 | 1 Laib, etwa 900 g | 40 | 240 °C | Weizen
+> Außen rundum gerösteter Sesam, innen zart und gelb vom Hartweizen.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 550
+60 g Wasser, lauwarm
+@ Hauptteig
+250 g Hartweizenmehl (Semola rimacinata)
+180 g Weizenmehl Type 550
+310 g Wasser
+10 g Salz
+10 g Olivenöl
+@ Außen
+60 g Sesam
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 55 | Mehle und Wasser mischen und 40 Minuten ruhen lassen. Sauerteig, Salz und Öl einkneten, bis der Teig elastisch ist.
+- Dehnen und falten | 270 | {df}
+- Formen und wälzen | 15 | Rund oder länglich formen, die Oberfläche anfeuchten und im Sesam wälzen. Mit der Naht nach oben ins Körbchen legen.
+- Kalt reifen | 600 | Abgedeckt im Kühlschrank reifen lassen. Vor dem Backen den Topf auf 240 °C aufheizen.
+- Backen | 45 | Einschneiden und 25 Minuten mit Deckel bei 240 °C, dann 20 Minuten offen bei 210 °C backen.
+! Sesam bräunt schnell. Wird er zu dunkel, für die letzten Minuten Backpapier auflegen.
+
+# olivenbrot | Olivenbrot mit Rosmarin | 2 | 1 Laib, etwa 950 g | 40 | 240 °C | Weizen
+> Ein Brot, das neben einer Schüssel Tomaten schon ein Abendessen ist.
+@ Sauerteig
+20 g Weizen-Anstellgut
+50 g Weizenmehl Type 550
+50 g Wasser, lauwarm
+@ Hauptteig
+430 g Weizenmehl Type 550
+290 g Wasser
+8 g Salz
+20 g Olivenöl
+130 g schwarze Oliven, entsteint
+1 EL Rosmarin, gehackt
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 45 | Mehl und Wasser mischen, 30 Minuten ruhen lassen. Sauerteig, Salz und Öl gründlich einkneten.
+- Dehnen und falten | 270 | Oliven gut abtropfen lassen und beim zweiten Falten mit dem Rosmarin einarbeiten. {df}
+- Formen | 15 | Länglich formen und mit der Naht nach oben ins bemehlte Körbchen legen.
+- Kalt reifen | 600 | Abgedeckt kühl stellen. Ofen mit Topf oder Stein rechtzeitig auf 240 °C aufheizen.
+- Backen | 45 | Schräg einschneiden. 25 Minuten mit Deckel oder Dampf bei 240 °C, dann 20 Minuten bei 210 °C backen.
+! Oliven bringen Salz mit. Deshalb steckt im Teig etwas weniger als üblich.
+
+# walnussbrot | Walnussbrot | 2 | 1 Laib, etwa 950 g | 35 | 240 °C | Weizen, Vollkorn
+> Geröstete Nüsse färben die Krume leicht violett und machen sie buttrig.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 1050
+60 g Wasser, lauwarm
+@ Hauptteig
+300 g Weizenmehl Type 1050
+120 g Weizenvollkornmehl
+310 g Wasser
+10 g Salz
+15 g Honig
+130 g Walnusskerne
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Nüsse rösten | 15 | Walnüsse bei 170 °C etwa 8 Minuten rösten, abkühlen lassen und grob brechen.
+- Teig kneten | 45 | Mehle und Wasser mischen und 30 Minuten quellen lassen. Sauerteig, Honig und Salz einkneten, die Nüsse erst zum Schluss.
+- Stockgare | 240 | Abgedeckt reifen lassen, in den ersten zwei Stunden dreimal falten.
+- Formen | 15 | Rund formen und mit der Naht nach oben ins bemehlte Körbchen setzen.
+- Stückgare | 90 | Gehen lassen, bis der Teig sichtbar gewachsen ist. Topf auf 240 °C aufheizen.
+- Backen | 45 | Kreuzförmig einschneiden. 25 Minuten mit Deckel bei 240 °C, dann 20 Minuten offen bei 200 °C backen.
+! Nüsse, die oben herausschauen, unter die Teighaut drücken. Sie verbrennen sonst.
+
+# sauerteig-baguette | Sauerteig-Baguette | 3 | 3 Stangen | 50 | 250 °C | Weizen
+> Knusprig, unregelmäßig geport und mit etwas mehr Charakter als das Hefe-Original.
+@ Sauerteig
+20 g Weizen-Anstellgut
+80 g Weizenmehl Type 550
+80 g Wasser, lauwarm
+@ Hauptteig
+450 g Weizenmehl Type 550
+290 g Wasser
+11 g Salz
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden, sobald er sich verdoppelt hat.
+- Teig mischen | 50 | Mehl und Wasser mischen und 40 Minuten ruhen lassen. Sauerteig und Salz einkneten.
+- Dehnen und falten | 180 | Dreimal im Abstand von 40 Minuten falten, danach ruhen lassen.
+- Kalt reifen | 840 | Abgedeckt in den Kühlschrank stellen. Kalter Teig lässt sich viel leichter formen.
+- Formen | 45 | In drei Stücke teilen, locker aufrollen und 25 Minuten entspannen lassen. Dann zu Stangen rollen und in ein bemehltes Leinentuch legen.
+- Stückgare | 60 | Im Tuch gehen lassen. Ofen mit Stein auf 250 °C aufheizen.
+- Backen | 24 | Jede Stange fünfmal flach längs einschneiden. Mit viel Dampf 10 Minuten backen, Dampf ablassen und 14 Minuten bei 230 °C fertig backen.
+! Die Klinge fast waagerecht halten. So stellt sich die Kruste auf.
+
+# sauerteig-focaccia | Focaccia mit Sauerteig | 1 | 1 Blech | 25 | 230 °C | Weizen
+> Außen knusprig vom Olivenöl, innen weich. Formen muss man hier gar nichts.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 550
+60 g Wasser, lauwarm
+@ Hauptteig
+450 g Weizenmehl Type 550
+350 g Wasser
+11 g Salz
+50 g Olivenöl
+@ Belag
+2 Zweige Rosmarin
+1 TL grobes Meersalz
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig mischen | 15 | Mehl, Wasser, Sauerteig, Salz und die Hälfte des Öls in einer Schüssel verrühren, bis kein trockenes Mehl mehr zu sehen ist.
+- Dehnen und falten | 240 | {df}
+- Kalt reifen | 720 | In den Kühlschrank stellen. Der Teig wird dadurch aromatischer.
+- Auf dem Blech gehen lassen | 150 | Teig auf das geölte Blech gleiten lassen, sanft auseinanderziehen und gehen lassen, bis er blubbert und wackelt.
+- Backen | 25 | Mit geölten Fingern tiefe Mulden drücken, restliches Öl, Rosmarin und Salz darauf verteilen. Bei 230 °C backen, bis der Boden goldbraun ist.
+! Restliches Öl mit einem Esslöffel Wasser verquirlen, dann bleiben die Mulden saftig.
+
+# sauerteig-ciabatta | Ciabatta mit Sauerteig | 3 | 4 kleine Brote | 45 | 245 °C | Weizen
+> Ein sehr weicher Teig, der große Poren bekommt, wenn man ihn in Ruhe lässt.
+@ Sauerteig
+20 g Weizen-Anstellgut
+70 g Weizenmehl Type 550
+70 g Wasser, lauwarm
+@ Hauptteig
+430 g Weizenmehl Type 550
+340 g Wasser
+10 g Salz
+20 g Olivenöl
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 60 | Mehl mit 300 g Wasser mischen und 40 Minuten ruhen lassen. Sauerteig und Salz einkneten, dann das restliche Wasser und das Öl schluckweise zugeben.
+- Dehnen und falten | 270 | {df}
+- Teilen | 15 | Teig auf eine reichlich bemehlte Fläche kippen und mit der Teigkarte in vier Rechtecke schneiden. Nicht kneten, nicht drücken.
+- Stückgare | 60 | Zwischen Falten eines bemehlten Tuchs ruhen lassen. Ofen mit Stein auf 245 °C aufheizen.
+- Backen | 25 | Vorsichtig umdrehen, einschießen und mit Dampf 10 Minuten bei 245 °C, dann 15 Minuten bei 220 °C backen.
+! Nasse Hände helfen beim Falten, viel Mehl erst beim Teilen.
+
+# sauerteig-toast | Buttertoast mit Sauerteig | 2 | 1 Kasten (30 cm) | 35 | 190 °C | Weizen
+> Feinporig, zart und mit einer leichten Säure, die gut zu Marmelade passt.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+420 g Weizenmehl Type 550
+230 g Milch
+60 g Butter, weich
+20 g Zucker
+10 g Salz
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und verwenden, sobald er sich verdoppelt hat.
+- Teig kneten | 20 | Alles außer der Butter 6 Minuten kneten. Butter in Stücken zugeben und weiterkneten, bis sich der Teig dünn ausziehen lässt.
+- Stockgare | 210 | Warm und abgedeckt ruhen lassen, nach einer Stunde einmal falten.
+- Formen | 20 | In vier Stücke teilen, rund formen, flach drücken und eng aufrollen. Quer in die gefettete Kastenform legen.
+- Stückgare | 150 | Gehen lassen, bis der Teig den Rand erreicht. Ofen auf 190 °C aufheizen.
+- Backen | 40 | Mit Milch bestreichen und backen. Nach dem Backen sofort aus der Form nehmen.
+! In Scheiben einfrieren und direkt aus dem Gefrierfach toasten.
+
+# bergkaeselaib | Bergkäselaib | 2 | 1 Laib, etwa 1 kg | 40 | 240 °C | Weizen, Roggen
+> Käsewürfel schmelzen in die Krume und werden an der Kruste zu Chips.
+@ Sauerteig
+20 g Weizen-Anstellgut
+60 g Weizenmehl Type 1050
+60 g Wasser, lauwarm
+@ Hauptteig
+380 g Weizenmehl Type 1050
+50 g Roggenmehl Type 1150
+300 g Wasser
+8 g Salz
+150 g Bergkäse
+1 TL schwarzer Pfeffer, grob
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 45 | Mehle und Wasser mischen und 30 Minuten ruhen lassen. Sauerteig, Salz und Pfeffer einkneten.
+- Dehnen und falten | 270 | Käse in 1 cm große Würfel schneiden und beim zweiten Falten einlegen. {df}
+- Formen | 15 | Rund formen, die Oberfläche soll möglichst glatt und geschlossen sein. Ins bemehlte Körbchen legen.
+- Kalt reifen | 600 | Abgedeckt kühl stellen. Topf vor dem Backen auf 240 °C aufheizen.
+- Backen | 45 | Kreuz einschneiden. 25 Minuten mit Deckel bei 240 °C, dann 20 Minuten offen bei 200 °C backen.
+! Den Topfboden mit Backpapier auslegen, denn austretender Käse klebt.
+
+== dinkel
+# dinkellaib | Dinkellaib mit Kochstück | 2 | 1 Laib, etwa 950 g | 35 | 240 °C | Dinkel
+> Dinkel trocknet leicht aus. Ein kurz gekochter Mehlbrei hält ihn tagelang frisch.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+70 g Dinkelmehl Type 630
+70 g Wasser, lauwarm
+@ Kochstück
+25 g Dinkelmehl Type 630
+125 g Wasser
+11 g Salz
+@ Hauptteig
+420 g Dinkelmehl Type 630
+160 g Wasser
+10 g Honig
+15 g Butter
+- Sauerteig ansetzen | 420 | Verrühren und reifen lassen. {reif}
+- Kochstück kochen | 60 | Mehl, Wasser und Salz unter Rühren aufkochen, bis ein Pudding entsteht. Direkt mit Folie abdecken und abkühlen lassen.
+- Teig kneten | 15 | Alle Zutaten 6 Minuten langsam und höchstens 2 Minuten schneller kneten. Dinkel wird sonst überknetet und reißt.
+- Stockgare | 180 | Zweimal sanft falten, dann ruhen lassen.
+- Formen | 10 | Rund formen und mit der Naht nach oben ins bemehlte Körbchen setzen.
+- Kalt reifen | 600 | Abgedeckt in den Kühlschrank stellen. Topf vor dem Backen auf 240 °C aufheizen.
+- Backen | 45 | Einschneiden. 25 Minuten mit Deckel bei 240 °C, dann 20 Minuten offen bei 210 °C backen.
+! Glänzt der Teig und wird wieder klebrig, war es zu viel des Knetens.
+
+# dinkelvollkorn | Dinkelvollkorn im Kasten | 1 | 1 Kasten (30 cm) | 20 | 220 °C | Dinkel, Vollkorn
+> Rühren, einfüllen, backen. Das unkomplizierteste Brot in diesem Kapitel.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+120 g Dinkelvollkornmehl
+120 g Wasser, lauwarm
+@ Quellstück
+50 g Leinsamen
+50 g Sonnenblumenkerne
+12 g Salz
+130 g Wasser, heiß
+@ Hauptteig
+420 g Dinkelvollkornmehl
+260 g Wasser
+15 g Honig
+- Sauerteig und Quellstück ansetzen | 600 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen. {reif}
+- Teig rühren | 15 | Alles mit einem stabilen Löffel oder der Maschine 6 Minuten langsam vermengen. Der Teig ist weich und nicht formbar.
+- Stockgare | 60 | Abgedeckt ruhen lassen.
+- Einfüllen | 5 | In die gefettete Kastenform geben und mit einem nassen Löffel glatt streichen.
+- Stückgare | 90 | Gehen lassen, bis feine Risse in der Oberfläche zu sehen sind. Ofen auf 220 °C aufheizen.
+- Backen | 60 | 10 Minuten bei 220 °C, dann 50 Minuten bei 180 °C. Kerntemperatur am Ende: 97 °C.
+! Einen halben Tag ruhen lassen, bevor du es schneidest.
+
+# dinkel-joghurt | Dinkel-Joghurt-Brot | 1 | 1 Laib, etwa 900 g | 30 | 240 °C | Dinkel
+> Joghurt macht die Krume weich und gibt eine frische, milde Note.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+70 g Dinkelmehl Type 1050
+70 g Wasser, lauwarm
+@ Hauptteig
+430 g Dinkelmehl Type 630
+150 g Naturjoghurt
+165 g Wasser
+10 g Salz
+10 g Honig
+- Sauerteig ansetzen | 420 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 15 | Alle Zutaten 7 Minuten langsam kneten, bis der Teig glatt ist.
+- Stockgare | 210 | Abgedeckt ruhen lassen, in der ersten Stunde zweimal falten.
+- Formen | 10 | Länglich formen und mit der Naht nach oben ins bemehlte Körbchen legen.
+- Stückgare | 75 | Gehen lassen. Ofen mit Stein auf 240 °C aufheizen.
+- Backen | 45 | Längs einschneiden. Mit Dampf 12 Minuten bei 240 °C, dann 33 Minuten bei 200 °C backen.
+! Mit Skyr oder Quark wird der Teig fester. Dann etwa 30 g mehr Wasser nehmen.
+
+# dinkel-karotte | Karottenbrot | 1 | 1 Laib, etwa 1 kg | 30 | 230 °C | Dinkel, Vollkorn
+> Orange Sprenkel, saftige Krume und eine Süße, die auch Kinder mögen.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+80 g Dinkelvollkornmehl
+80 g Wasser, lauwarm
+@ Hauptteig
+350 g Dinkelmehl Type 630
+80 g Dinkelvollkornmehl
+200 g Karotten, fein geraspelt
+180 g Wasser
+11 g Salz
+50 g Kürbiskerne
+15 g Rapsöl
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 20 | Alles außer den Kernen 7 Minuten langsam kneten. Kerne kurz unterheben. Karotten geben noch Wasser ab, also nicht vorschnell nachgießen.
+- Stockgare | 180 | Abgedeckt ruhen lassen, zweimal falten.
+- Formen | 10 | Rund formen und ins bemehlte Körbchen legen.
+- Stückgare | 80 | Gehen lassen. Topf auf 230 °C aufheizen.
+- Backen | 50 | Einschneiden. 25 Minuten mit Deckel bei 230 °C, dann 25 Minuten offen bei 200 °C backen.
+! Karotten sehr fein reiben, dann verschwinden sie fast ganz in der Krume.
+
+# dinkel-kuerbiskern | Kürbiskernbrot | 2 | 1 Laib, etwa 1 kg | 35 | 240 °C | Dinkel, Roggen
+> Geröstete Kerne im Teig und auf der Kruste. Ein Spritzer Kernöl gibt Farbe.
+@ Sauerteig
+15 g Roggen-Anstellgut
+90 g Roggenmehl Type 1150
+90 g Wasser, lauwarm
+@ Quellstück
+100 g Kürbiskerne, geröstet
+11 g Salz
+100 g Wasser, heiß
+@ Hauptteig
+400 g Dinkelmehl Type 1050
+180 g Wasser
+10 g Kürbiskernöl
+@ Außen
+40 g Kürbiskerne
+- Sauerteig und Quellstück ansetzen | 720 | Beides getrennt verrühren und abgedeckt über Nacht stehen lassen.
+- Teig kneten | 15 | Alles 7 Minuten langsam kneten, bis sich der Teig vom Rand löst.
+- Stockgare | 120 | Abgedeckt ruhen lassen, nach einer Stunde falten.
+- Formen und wälzen | 15 | Rund formen, anfeuchten, in Kürbiskernen wälzen und ins Körbchen setzen.
+- Stückgare | 75 | Gehen lassen. Topf auf 240 °C aufheizen.
+- Backen | 50 | Kreuz einschneiden. 25 Minuten mit Deckel bei 240 °C, dann 25 Minuten offen bei 200 °C backen.
+! Kerne in der trockenen Pfanne rösten, bis sie knacken. Danach gleich vom Herd nehmen.
+
+# dinkel-hafer-honig | Hafer-Honig-Brot | 1 | 1 Laib, etwa 950 g | 30 | 230 °C | Dinkel
+> Mit Haferbrei im Teig und Flocken auf der Kruste. Schmeckt nach Frühstück.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+70 g Dinkelmehl Type 630
+70 g Wasser, lauwarm
+@ Brühstück
+80 g Haferflocken, kernig
+180 g Wasser, kochend
+11 g Salz
+@ Hauptteig
+400 g Dinkelmehl Type 630
+120 g Wasser
+30 g Honig
+@ Außen
+30 g Haferflocken
+- Sauerteig ansetzen | 420 | Verrühren und reifen lassen. Das Brühstück ebenfalls anrühren und abgedeckt auskühlen lassen.
+- Teig kneten | 15 | Alles 7 Minuten langsam kneten. Der Teig soll weich sein, aber noch zusammenhalten.
+- Stockgare | 180 | Abgedeckt ruhen lassen, zweimal falten.
+- Formen | 15 | Länglich formen, anfeuchten und in Haferflocken rollen. Ins Körbchen oder in eine Kastenform legen.
+- Stückgare | 80 | Gehen lassen. Ofen auf 230 °C aufheizen.
+- Backen | 45 | Mit Dampf 10 Minuten bei 230 °C, dann 35 Minuten bei 195 °C backen.
+! Honig bräunt schnell. Bei Bedarf nach 25 Minuten abdecken.
+
+# emmer-dinkel | Emmerbrot | 2 | 1 Laib, etwa 900 g | 30 | 240 °C | Dinkel, Vollkorn
+> Ein altes Getreide mit nussigem Geschmack, gestützt von hellem Dinkel.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+100 g Emmervollkornmehl
+100 g Wasser, lauwarm
+@ Hauptteig
+150 g Emmervollkornmehl
+260 g Dinkelmehl Type 630
+230 g Wasser
+10 g Salz
+10 g Honig
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. Emmer steigt weniger hoch, achte lieber auf Bläschen und Geruch.
+- Teig kneten | 15 | Alle Zutaten 7 Minuten langsam kneten.
+- Stockgare | 150 | Abgedeckt ruhen lassen, in der ersten Stunde zweimal sanft falten.
+- Formen | 10 | Rund formen und mit der Naht nach oben ins bemehlte Körbchen setzen.
+- Kalt reifen | 480 | Abgedeckt in den Kühlschrank stellen. Topf vor dem Backen auf 240 °C aufheizen.
+- Backen | 45 | Einschneiden. 25 Minuten mit Deckel bei 240 °C, dann 20 Minuten offen bei 210 °C backen.
+! Einkorn geht genauso, braucht aber rund 30 g weniger Wasser.
+
+# dinkel-kartoffel | Dinkel-Kartoffel-Laib | 1 | 1 Laib, etwa 1 kg | 35 | 230 °C | Dinkel
+> Kartoffeln vom Vortag machen das Brot weich und lange haltbar.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+70 g Dinkelmehl Type 630
+70 g Wasser, lauwarm
+@ Hauptteig
+430 g Dinkelmehl Type 630
+200 g gekochte Kartoffeln, zerdrückt
+170 g Wasser
+11 g Salz
+15 g Butter
+1 Prise Muskat
+- Sauerteig ansetzen | 420 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 15 | Alles 7 Minuten langsam kneten. Je nach Kartoffelsorte einen Schluck Wasser zurückhalten.
+- Stockgare | 180 | Abgedeckt ruhen lassen, zweimal falten.
+- Formen | 10 | Rund formen und ins bemehlte Körbchen legen.
+- Stückgare | 80 | Gehen lassen. Topf auf 230 °C aufheizen.
+- Backen | 50 | Einschneiden. 25 Minuten mit Deckel bei 230 °C, dann 25 Minuten offen bei 200 °C backen.
+! Mehlige Kartoffeln nehmen und ausdampfen lassen, bevor sie in den Teig kommen.
+
+# dinkel-buttermilch | Buttermilchkruste | 2 | 1 Laib, etwa 950 g | 30 | 240 °C | Dinkel, Roggen
+> Kräftig, leicht säuerlich und mit rustikal gemehlter Oberfläche.
+@ Sauerteig
+15 g Roggen-Anstellgut
+100 g Roggenmehl Type 1150
+100 g Wasser, lauwarm
+@ Hauptteig
+400 g Dinkelmehl Type 1050
+260 g Buttermilch
+11 g Salz
+10 g Honig
+- Sauerteig ansetzen | 720 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig kneten | 15 | Buttermilch zimmerwarm verwenden. Alles 7 Minuten langsam kneten.
+- Stockgare | 120 | Abgedeckt ruhen lassen, nach einer Stunde einmal falten.
+- Formen | 10 | Rund formen und mit der Naht nach unten ins stark bemehlte Körbchen legen.
+- Stückgare | 70 | Gehen lassen. Ofen mit Stein auf 240 °C aufheizen.
+- Backen | 50 | Stürzen und mit der Naht nach oben einschießen. Mit Dampf 12 Minuten bei 240 °C, dann 38 Minuten bei 200 °C backen.
+! Keine Buttermilch da? Zwei Drittel Joghurt und ein Drittel Wasser tun es auch.
+
+# dinkel-apfel | Apfel-Haselnuss-Brot | 2 | 1 Laib, etwa 1 kg | 40 | 230 °C | Dinkel, Vollkorn
+> Herbst im Brotkorb. Mit Käse ebenso gut wie mit Butter und Honig.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+80 g Dinkelvollkornmehl
+80 g Wasser, lauwarm
+@ Hauptteig
+380 g Dinkelmehl Type 630
+150 g Apfel, grob geraspelt
+160 g Wasser
+10 g Salz
+90 g Haselnüsse, geröstet
+1/2 TL Zimt
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 20 | Alles außer den Nüssen 7 Minuten langsam kneten. Nüsse grob hacken und kurz unterheben.
+- Stockgare | 180 | Abgedeckt ruhen lassen, zweimal falten.
+- Formen | 10 | Länglich formen und ins bemehlte Körbchen legen.
+- Stückgare | 80 | Gehen lassen. Topf auf 230 °C aufheizen.
+- Backen | 50 | Einschneiden. 25 Minuten mit Deckel bei 230 °C, dann 25 Minuten offen bei 195 °C backen.
+! Säuerliche Äpfel wie Boskoop behalten beim Backen am meisten Geschmack.

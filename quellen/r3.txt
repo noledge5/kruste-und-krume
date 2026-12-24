@@ -1,0 +1,868 @@
+== suess
+# sauerteigzopf | Zopf mit Sauerteig | 2 | 1 Zopf | 40 | 180 °C | Weizen
+> Fädige Krume und Buttergeschmack, ganz ohne Hefewürfel.
+@ Sauerteig
+20 g Weizen-Anstellgut
+100 g Weizenmehl Type 550
+100 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+150 g Milch
+70 g Zucker
+70 g Butter, weich
+1 Ei
+7 g Salz
+@ Zum Bestreichen
+1 Eigelb
+2 EL Milch
+2 EL Hagelzucker
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden, sonst wird der Zopf sauer.
+- Teig kneten | 20 | Alles außer der Butter 8 Minuten kneten. Butter in Stückchen zugeben und kneten, bis der Teig seidig ist.
+- Stockgare | 240 | Warm und abgedeckt ruhen lassen.
+- Flechten | 25 | In drei Stücke teilen, zu langen Strängen rollen und locker flechten.
+- Stückgare | 180 | Warm gehen lassen, bis der Zopf deutlich größer ist und beim Rütteln wackelt. Ofen auf 180 °C aufheizen.
+- Backen | 32 | Bestreichen, mit Hagelzucker bestreuen und goldbraun backen.
+! Am Vorabend flechten und über Nacht kühl stellen, dann gibt es ihn zum Frühstück.
+
+# zimtschnecken | Zimtschnecken | 2 | 12 Stück | 45 | 180 °C | Weizen
+> Außen karamellig, in der Mitte weich. Mit wenig Guss, damit der Zimt vorne steht.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+420 g Weizenmehl Type 550
+180 g Milch
+60 g Zucker
+70 g Butter, weich
+1 Ei
+7 g Salz
+1/2 TL Kardamom
+@ Füllung
+90 g Butter, weich
+100 g brauner Zucker
+2 EL Zimt
+@ Guss
+60 g Puderzucker
+1 EL Milch
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden.
+- Teig kneten | 20 | Alles außer der Butter 8 Minuten kneten, Butter zugeben und weiterkneten, bis der Teig glatt ist.
+- Stockgare | 240 | Warm und abgedeckt ruhen lassen.
+- Füllen und schneiden | 25 | Teig auf 40 × 50 cm ausrollen, mit der Füllung bestreichen, aufrollen und in zwölf Scheiben schneiden. In eine gebutterte Form setzen.
+- Stückgare | 180 | Warm gehen lassen, bis sich die Schnecken berühren. Ofen auf 180 °C aufheizen.
+- Backen | 26 | Goldbraun backen, etwas abkühlen lassen und mit dem Guss beträufeln.
+! Mit einem Stück Garn geschnitten bleiben die Schnecken rund.
+
+# rosinenbrot | Rosinenbrot | 1 | 1 Kasten (30 cm) | 30 | 185 °C | Weizen
+> Zum Toasten gemacht. Die Rosinen baden vorher, damit sie den Teig nicht austrocknen.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+210 g Milch
+50 g Butter, weich
+40 g Zucker
+8 g Salz
+180 g Rosinen
+1 TL Zimt
+- Sauerteig ansetzen | 300 | Warm reifen lassen und jung verwenden. Rosinen mit heißem Wasser bedecken und quellen lassen.
+- Teig kneten | 20 | Alles außer den Rosinen 10 Minuten kneten. Rosinen gut abtropfen lassen und kurz unterheben.
+- Stockgare | 210 | Warm und abgedeckt ruhen lassen.
+- Formen | 10 | Flach drücken, eng aufrollen und in die gefettete Kastenform legen.
+- Stückgare | 160 | Gehen lassen, bis der Teig den Rand erreicht. Ofen auf 185 °C aufheizen.
+- Backen | 40 | Mit Milch bestreichen und backen. Nach 25 Minuten abdecken, falls die Rosinen dunkel werden.
+! Rosinen in Apfelsaft oder Tee quellen lassen gibt noch mehr Geschmack.
+
+# schokobrot | Schokobrot mit Kirschen | 2 | 1 Laib, etwa 1 kg | 35 | 230 °C | Weizen
+> Kein Kuchen, sondern ein richtiges Brot mit Kakao, Zartbitter und Kirschen.
+@ Sauerteig
+20 g Weizen-Anstellgut
+70 g Weizenmehl Type 550
+70 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+35 g Kakaopulver
+320 g Wasser
+45 g Zucker
+9 g Salz
+110 g Zartbitterschokolade, gehackt
+100 g getrocknete Kirschen
+- Sauerteig ansetzen | 480 | Verrühren und reifen lassen. {reif}
+- Teig kneten | 45 | Mehl, Kakao und Wasser mischen und 30 Minuten ruhen lassen. Sauerteig, Zucker und Salz einkneten.
+- Dehnen und falten | 270 | Schokolade und Kirschen beim zweiten Falten einlegen. {df}
+- Formen | 15 | Rund formen und mit der Naht nach oben ins bemehlte Körbchen setzen.
+- Kalt reifen | 600 | Abgedeckt kühl stellen. Topf vor dem Backen auf 230 °C aufheizen.
+- Backen | 45 | Einschneiden. 25 Minuten mit Deckel bei 230 °C, dann 20 Minuten offen bei 195 °C backen.
+! Die Kruste ist von Anfang an dunkel. Verlass dich auf Zeit und Klopfprobe.
+
+# sauerteig-brioche | Brioche mit Sauerteig | 3 | 1 Kranzform (24 cm) | 45 | 175 °C | Weizen
+> Viel Butter, viel Zeit, wenig Handgriffe. Die Kälte macht den Teig formbar.
+@ Sauerteig
+20 g Weizen-Anstellgut
+80 g Weizenmehl Type 550
+80 g Wasser, lauwarm
+@ Hauptteig
+320 g Weizenmehl Type 550
+60 g Milch
+3 Eier
+50 g Zucker
+7 g Salz
+150 g Butter, weich
+@ Zum Bestreichen
+1 Eigelb
+1 EL Milch
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden.
+- Teig kneten | 30 | Alles außer der Butter 10 Minuten kneten. Butter löffelweise einarbeiten, bis sich der Teig von der Schüssel löst.
+- Stockgare | 180 | Bei Raumtemperatur ruhen lassen.
+- Kalt reifen | 720 | Abgedeckt in den Kühlschrank stellen.
+- Formen | 15 | In acht Stücke teilen, zügig rund formen und nebeneinander in die gebutterte Form setzen. Eine Kastenform geht genauso.
+- Stückgare | 240 | Warm gehen lassen, bis die Form fast gefüllt ist. Ofen auf 175 °C aufheizen.
+- Backen | 38 | Bestreichen und goldbraun backen. Kerntemperatur: 92 °C.
+! Wird die Butter beim Kneten flüssig, kommt der Teig 15 Minuten in den Kühlschrank.
+
+# nusszopf | Nusszopf | 2 | 1 Zopf | 45 | 180 °C | Dinkel
+> Aufgerollt, längs geschnitten und verdreht, sodass die Füllung sichtbar bleibt.
+@ Sauerteig
+20 g Dinkel-Anstellgut
+80 g Dinkelmehl Type 630
+80 g Wasser, lauwarm
+@ Hauptteig
+370 g Dinkelmehl Type 630
+130 g Milch
+60 g Zucker
+60 g Butter, weich
+1 Ei
+6 g Salz
+@ Füllung
+200 g Haselnüsse, gemahlen
+80 g Zucker
+100 g Milch, heiß
+1 TL Zimt
+@ Guss
+80 g Puderzucker
+2 EL Zitronensaft
+- Sauerteig ansetzen | 300 | Warm reifen lassen und jung verwenden.
+- Teig kneten | 18 | Alles außer der Butter 5 Minuten langsam kneten, Butter zugeben und noch 4 Minuten kneten.
+- Stockgare | 210 | Warm und abgedeckt ruhen lassen. Füllung verrühren und abkühlen lassen.
+- Füllen und drehen | 25 | Teig auf 35 × 45 cm ausrollen, bestreichen, aufrollen und längs halbieren. Beide Stränge mit den Schnittflächen nach oben verdrehen und aufs Blech legen.
+- Stückgare | 150 | Warm gehen lassen. Ofen auf 180 °C aufheizen.
+- Backen | 42 | Backen und nach 25 Minuten abdecken. Noch warm mit dem Guss bestreichen.
+! Die Rolle vor dem Schneiden 15 Minuten kühlen, dann schmiert nichts.
+
+# buchteln | Buchteln mit Marmelade | 2 | 12 Stück | 40 | 175 °C | Weizen
+> Dicht an dicht gebacken, weich an den Seiten, golden oben. Vanillesoße nicht vergessen.
+@ Sauerteig
+20 g Weizen-Anstellgut
+90 g Weizenmehl Type 550
+90 g Wasser, lauwarm
+@ Hauptteig
+400 g Weizenmehl Type 550
+150 g Milch
+60 g Zucker
+70 g Butter, weich
+1 Ei
+2 Eigelb
+6 g Salz
+@ Füllung
+150 g Marillen- oder Zwetschgenmarmelade
+50 g Butter, flüssig
+2 EL Puderzucker
+- Sauerteig ansetzen | 300 | Warm bei 26 bis 28 °C reifen lassen und jung verwenden.
+- Teig kneten | 20 | Alles außer der Butter 8 Minuten kneten, dann die Butter einarbeiten.
+- Stockgare | 240 | Warm und abgedeckt ruhen lassen.
+- Füllen | 25 | In zwölf Stücke teilen, flach drücken, je einen Teelöffel Marmelade daraufgeben und gut verschließen. In flüssiger Butter wenden und mit der Naht nach unten in die Form setzen.
+- Stückgare | 170 | Warm gehen lassen. Ofen auf 175 °C aufheizen.
+- Backen | 30 | Goldgelb backen und mit Puderzucker bestäuben.
+! Feste Marmelade nehmen, dünne läuft aus.
+
+# fruechtebrot | Früchtebrot | 1 | 2 kleine Laibe | 40 | 180 °C | Roggen
+> Fast nur Frucht und Nuss, gerade so von Teig zusammengehalten. Reift wochenlang.
+@ Sauerteig
+20 g Roggen-Anstellgut
+100 g Roggenmehl Type 1150
+100 g Wasser, lauwarm
+@ Früchte
+200 g getrocknete Birnen
+150 g getrocknete Feigen
+150 g getrocknete Zwetschgen
+100 g Rosinen
+200 g Apfelsaft
+@ Hauptteig
+200 g Roggenmehl Type 1150
+150 g Walnuss- und Haselnusskerne
+7 g Salz
+2 TL Lebkuchengewürz
+- Sauerteig und Früchte ansetzen | 780 | Sauerteig verrühren. Früchte klein schneiden und im Apfelsaft einweichen. Beides abgedeckt über Nacht stehen lassen.
+- Teig mischen | 20 | Alles samt Einweichsaft mit der Hand vermengen, bis der Teig alle Früchte umhüllt.
+- Teigruhe | 60 | Abgedeckt stehen lassen.
+- Formen | 15 | Mit nassen Händen zwei Laibe formen und auf Backpapier setzen.
+- Stückgare | 90 | Gehen lassen. Ofen auf 180 °C aufheizen.
+- Backen | 65 | 15 Minuten bei 180 °C, dann 50 Minuten bei 160 °C backen. Noch heiß mit Apfelsaft bestreichen.
+! In Butterbrotpapier gewickelt drei Tage durchziehen lassen, dann erst anschneiden.
+
+== reste
+# cracker | Saaten-Cracker | 1 | 2 Bleche | 15 | 170 °C | Weizen, Reste
+> Die schnellste Verwendung für Anstellgut, das beim Auffrischen übrig bleibt.
+@ Teig
+200 g Anstellgut-Reste (Weizen oder Dinkel)
+60 g Weizenvollkornmehl
+40 g Olivenöl
+60 g gemischte Saaten
+5 g Salz
+1 TL getrockneter Rosmarin
+- Teig mischen | 10 | Alles zu einem weichen Teig verkneten.
+- Ruhen lassen | 30 | Abgedeckt quellen lassen. Ofen auf 170 °C aufheizen.
+- Ausrollen | 10 | Zwischen zwei Lagen Backpapier zwei Millimeter dünn ausrollen. Mit einem Glas Kreise ausstechen oder mit dem Teigrad Rechtecke schneiden.
+- Backen | 22 | Backen, bis die Ränder braun sind, und auf dem Blech auskühlen lassen.
+! Sind sie nach dem Abkühlen noch biegsam, kommen sie fünf Minuten zurück in den Ofen.
+
+# reste-pfannkuchen | Fluffige Pfannkuchen | 1 | 12 kleine Stück | 20 | Pfanne | Weizen, Reste
+> Sonntagsfrühstück aus dem, was sonst im Biomüll landet.
+@ Teig
+200 g Anstellgut-Reste (Weizen oder Dinkel)
+120 g Weizenmehl Type 405
+160 g Milch
+2 Eier
+30 g Zucker
+30 g Butter, flüssig
+2 TL Backpulver
+1 Prise Salz
+@ Zum Servieren
+150 g Blaubeeren
+4 EL Ahornsirup
+- Teig rühren | 5 | Flüssige Zutaten verquirlen, die trockenen kurz unterrühren. Kleine Klümpchen dürfen bleiben.
+- Ruhen lassen | 10 | Den Teig stehen lassen, bis er Blasen wirft.
+- Backen | 20 | In wenig Butter bei mittlerer Hitze backen. Wenden, sobald oben Bläschen platzen.
+! Fertige Pfannkuchen im Ofen bei 80 °C warm halten.
+
+# reste-waffeln | Knusperwaffeln | 1 | 8 Stück | 20 | Waffeleisen | Weizen, Reste
+> Über Nacht angerührt, außen kross und innen zart.
+@ Vorteig
+150 g Anstellgut-Reste (Weizen oder Dinkel)
+200 g Weizenmehl Type 405
+300 g Buttermilch
+@ Teig
+2 Eier
+80 g Butter, flüssig
+40 g Zucker
+1/2 TL Natron
+1 Prise Salz
+- Vorteig ansetzen | 600 | Verrühren und abgedeckt über Nacht in den Kühlschrank stellen.
+- Teig rühren | 10 | Eier trennen. Eigelb, Butter, Zucker, Salz und Natron unter den Vorteig rühren. Eiweiß steif schlagen und unterheben.
+- Backen | 25 | Im heißen, leicht gefetteten Waffeleisen goldbraun backen.
+! Auf einem Gitter abkühlen lassen, gestapelt werden sie weich.
+
+# reste-bananenbrot | Bananenbrot | 1 | 1 Kasten (25 cm) | 15 | 175 °C | Weizen, Reste
+> Je brauner die Bananen, desto besser. Der Sauerteig bremst die Süße.
+@ Teig
+150 g Anstellgut-Reste (Weizen oder Dinkel)
+3 sehr reife Bananen
+180 g Weizenmehl Type 405
+90 g brauner Zucker
+80 g Butter, flüssig
+2 Eier
+1 TL Natron
+1 TL Zimt
+1 Prise Salz
+70 g Walnusskerne
+- Teig rühren | 15 | Ofen auf 175 °C aufheizen. Bananen zerdrücken, mit Zucker, Butter, Eiern und Anstellgut verrühren. Trockene Zutaten kurz unterheben.
+- Backen | 55 | In der gefetteten Form backen. Bleibt am Holzstäbchen kein Teig hängen, ist es fertig.
+! Eine längs halbierte Banane auf dem Teig karamellisiert beim Backen.
+
+# reste-flammkuchen | Flammkuchen | 1 | 2 Stück | 20 | 250 °C | Weizen, Reste
+> Dünner Boden, wenig Belag, viel Hitze.
+@ Teig
+150 g Anstellgut-Reste (Weizen)
+180 g Weizenmehl Type 550
+60 g Wasser
+20 g Rapsöl
+5 g Salz
+@ Belag
+200 g Crème fraîche
+2 Zwiebeln
+120 g Speck, in Streifen
+1 Prise Muskat
+- Teig kneten | 8 | Alles zu einem glatten, festen Teig verkneten.
+- Ruhen lassen | 45 | Abgedeckt entspannen lassen. Ofen mit Blech auf 250 °C aufheizen.
+- Ausrollen und belegen | 12 | Teig hauchdünn ausrollen, mit Crème fraîche bestreichen, hauchdünne Zwiebelringe und Speck darauf verteilen.
+- Backen | 20 | Nacheinander je 8 bis 10 Minuten backen, bis der Rand dunkel wird.
+! Mit Lauch und Ziegenkäse wird daraus eine vegetarische Variante.
+
+# reste-knaecke | Knäckebrot | 1 | 2 Bleche | 15 | 160 °C | Roggen, Reste
+> Bricht laut und hält sich wochenlang in der Dose.
+@ Teig
+200 g Anstellgut-Reste (Roggen)
+100 g Roggenvollkornmehl
+60 g Haferflocken
+50 g Sonnenblumenkerne
+40 g Leinsamen
+30 g Sesam
+150 g Wasser
+20 g Rapsöl
+6 g Salz
+- Teig rühren | 5 | Alles zu einer streichfähigen Masse verrühren.
+- Ruhen lassen | 45 | Quellen lassen. Ofen auf 160 °C Umluft aufheizen.
+- Ausstreichen | 10 | Dünn auf zwei mit Backpapier belegte Bleche streichen.
+- Backen | 60 | Nach 15 Minuten in Stücke schneiden und weiterbacken, bis alles trocken ist. Zwischendurch die Tür kurz öffnen.
+! Im ausgeschalteten Ofen bei leicht geöffneter Tür nachtrocknen lassen.
+
+# reste-schokokuchen | Schokokuchen vom Blech | 1 | 16 Stücke | 20 | 170 °C | Weizen, Reste
+> Dicht, dunkel, saftig. Niemand errät die Geheimzutat.
+@ Teig
+180 g Zartbitterschokolade
+150 g Butter
+160 g Zucker
+3 Eier
+120 g Anstellgut-Reste (Weizen oder Dinkel)
+60 g Weizenmehl Type 405
+30 g Kakaopulver
+1 Prise Salz
+- Schmelzen | 10 | Ofen auf 170 °C aufheizen. Schokolade und Butter über dem Wasserbad schmelzen und lauwarm abkühlen lassen.
+- Teig rühren | 8 | Eier und Zucker schaumig rühren, Schokolade und Anstellgut einrühren, Mehl, Kakao und Salz unterheben.
+- Backen | 24 | In einer Form von 20 × 30 cm backen. Die Mitte darf noch leicht feucht sein.
+- Auskühlen | 60 | In der Form abkühlen lassen, erst dann schneiden.
+! Grobes Salz auf dem noch warmen Kuchen hebt die Schokolade hervor.
+
+== klassiker
+# baguette | Französisches Baguette | 2 | 3 Stangen | 35 | 250 °C | Weizen, Hefe
+> Vier Zutaten und eine Nacht. Mehr braucht es nicht.
+@ Teig
+500 g Weizenmehl Type 550
+340 g Wasser
+3 g frische Hefe
+10 g Salz
+- Teig mischen | 15 | Hefe im Wasser auflösen, mit Mehl und Salz 5 Minuten kneten.
+- Dehnen und falten | 90 | Dreimal im Abstand von 30 Minuten falten.
+- Kalt reifen | 960 | Abgedeckt in den Kühlschrank stellen.
+- Formen | 40 | In drei Stücke teilen, locker aufrollen, 20 Minuten ruhen lassen und zu Stangen rollen. In ein bemehltes Tuch legen.
+- Stückgare | 45 | Gehen lassen. Ofen mit Stein auf 250 °C aufheizen.
+- Backen | 22 | Flach längs einschneiden und mit viel Dampf kräftig ausbacken.
+! Eine Tasse heißes Wasser in ein vorgeheiztes Blech gießen, das ersetzt den Dampfbackofen.
+
+# ciabatta | Ciabatta | 2 | 3 Brote | 30 | 240 °C | Weizen, Hefe
+> Der italienische Pantoffel mit großen Poren.
+@ Vorteig (Biga)
+200 g Weizenmehl Type 550
+110 g Wasser
+1 g frische Hefe
+@ Hauptteig
+300 g Weizenmehl Type 550
+270 g Wasser
+4 g frische Hefe
+11 g Salz
+20 g Olivenöl
+- Vorteig ansetzen | 840 | Kurz zu einem festen Teig vermengen und abgedeckt bei kühler Raumtemperatur reifen lassen.
+- Teig kneten | 20 | Vorteig zerzupfen und mit den Zutaten kneten. Das letzte Wasser und das Öl erst nach und nach zugeben.
+- Dehnen und falten | 120 | Dreimal im Abstand von 30 Minuten falten, dann ruhen lassen.
+- Teilen | 10 | Auf viel Mehl kippen, in drei Stücke schneiden und auf Backpapier legen.
+- Stückgare | 40 | Ruhen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 24 | Mit Dampf goldbraun backen.
+! Je weniger du den Teig anfasst, desto größer werden die Poren.
+
+# focaccia | Focaccia mit Tomaten | 1 | 1 Blech | 20 | 220 °C | Weizen, Hefe
+> Für Gäste, fürs Picknick, für den Balkon.
+@ Teig
+500 g Weizenmehl Type 550
+380 g Wasser, lauwarm
+10 g frische Hefe
+11 g Salz
+60 g Olivenöl
+@ Belag
+250 g Kirschtomaten
+1 TL Oregano
+1 TL grobes Meersalz
+- Teig mischen | 10 | Hefe im Wasser auflösen, mit Mehl, Salz und einem Drittel des Öls verrühren.
+- Dehnen und falten | 90 | Zweimal in der Schüssel falten, dann ruhen lassen.
+- Auf dem Blech gehen lassen | 50 | Auf das geölte Blech geben, auseinanderziehen und gehen lassen. Ofen auf 220 °C aufheizen.
+- Backen | 25 | Mulden drücken, Tomaten, Oregano, Salz und restliches Öl darauf verteilen und goldbraun backen.
+! Tomaten vorher halbieren und leicht salzen, dann weicht der Teig nicht durch.
+
+# toastbrot | Weißes Toastbrot | 1 | 1 Kasten (30 cm) | 25 | 190 °C | Weizen, Hefe
+> Weich, gleichmäßig und mit Zutaten, die man alle kennt.
+@ Teig
+500 g Weizenmehl Type 550
+310 g Milch, lauwarm
+15 g frische Hefe
+50 g Butter, weich
+15 g Zucker
+10 g Salz
+- Teig kneten | 15 | Alles 10 Minuten zu einem glatten, elastischen Teig kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Formen | 15 | In vier Stücke teilen, rund formen, flach drücken, aufrollen und quer in die gefettete Form legen.
+- Stückgare | 50 | Gehen lassen, bis der Teig den Rand erreicht. Ofen auf 190 °C aufheizen.
+- Backen | 38 | Mit Milch bestreichen und backen. Sofort aus der Form nehmen.
+! Für eckige Scheiben eine Form mit Deckel oder ein beschwertes Blech verwenden.
+
+# no-knead-brot | Brot ohne Kneten | 1 | 1 Laib, etwa 800 g | 10 | 240 °C | Weizen, Hefe
+> Zehn Minuten Arbeit, den Rest macht die Zeit. Weltweit berühmt geworden durch seine Einfachheit.
+@ Teig
+450 g Weizenmehl Type 550
+340 g Wasser
+1 g frische Hefe
+9 g Salz
+- Teig mischen | 5 | Alles mit dem Löffel verrühren, bis kein Mehl mehr zu sehen ist.
+- Lange Gare | 960 | Abgedeckt bei Raumtemperatur stehen lassen, bis die Oberfläche voller Blasen ist.
+- Formen | 5 | Auf Mehl kippen, viermal zur Mitte falten und mit der Naht nach unten auf Backpapier legen.
+- Stückgare | 60 | Ruhen lassen. Topf mit Deckel auf 240 °C aufheizen.
+- Backen | 45 | Mit dem Backpapier in den Topf heben. 30 Minuten mit Deckel, dann 15 Minuten offen backen.
+! Ein erbsengroßes Stück Hefe wiegt ungefähr ein Gramm.
+
+# bauernbrot | Schnelles Bauernbrot | 1 | 1 Laib, etwa 900 g | 20 | 240 °C | Weizen, Roggen, Hefe
+> Nachmittags angefangen, abends gegessen.
+@ Teig
+350 g Weizenmehl Type 1050
+150 g Roggenmehl Type 1150
+340 g Wasser, lauwarm
+15 g frische Hefe
+11 g Salz
+1 EL Apfelessig
+1 TL Brotgewürz
+- Teig kneten | 15 | Hefe im Wasser auflösen und mit allen Zutaten 8 Minuten kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Formen | 10 | Oval formen, auf ein Blech legen und mit Mehl bestäuben.
+- Stückgare | 40 | Gehen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 45 | Einschneiden. 10 Minuten bei 240 °C mit Dampf, dann 35 Minuten bei 200 °C backen.
+! Der Essig ersetzt die Säure, die der Roggen sonst vom Sauerteig bekommt.
+
+# wurzelbrot | Wurzelbrot | 1 | 2 Stück | 15 | 240 °C | Weizen, Roggen, Hefe
+> Gedreht statt geformt. Ein Schweizer Liebling zum Grillen.
+@ Teig
+430 g Weizenmehl Type 550
+70 g Roggenmehl Type 1150
+360 g Wasser
+5 g frische Hefe
+11 g Salz
+- Teig mischen | 10 | Alles mit dem Löffel oder der Maschine zu einem weichen Teig verrühren.
+- Dehnen und falten | 60 | Zweimal in der Schüssel falten.
+- Kalt reifen | 720 | Abgedeckt in den Kühlschrank stellen.
+- Drehen | 5 | Auf Mehl kippen, längs halbieren, jedes Stück mehrmals verdrehen und aufs Blech legen.
+- Stückgare | 45 | Ruhen lassen. Ofen auf 240 °C aufheizen.
+- Backen | 30 | Mit Dampf 10 Minuten bei 240 °C, dann 20 Minuten bei 210 °C backen.
+! Ordentlich Mehl auf der Fläche gibt das typische Muster.
+
+# kartoffelbrot | Kartoffelbrot | 1 | 1 Laib, etwa 950 g | 25 | 220 °C | Weizen, Hefe
+> Saftig und weich, auch am dritten Tag noch.
+@ Teig
+450 g Weizenmehl Type 550
+220 g gekochte Kartoffeln, zerdrückt
+210 g Wasser, lauwarm
+12 g frische Hefe
+11 g Salz
+20 g Butter
+- Teig kneten | 12 | Alles 8 Minuten kneten. Kartoffeln vorher ganz abkühlen lassen.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Formen | 10 | Rund formen und in ein bemehltes Körbchen oder aufs Blech setzen.
+- Stückgare | 45 | Gehen lassen. Ofen auf 220 °C aufheizen.
+- Backen | 45 | Einschneiden. 10 Minuten bei 220 °C, dann 35 Minuten bei 195 °C backen.
+! Ein Rest Kartoffelbrei vom Vortag geht auch. Dann etwas Wasser weglassen.
+
+# zwiebelbrot | Röstzwiebelbrot | 1 | 1 Laib, etwa 900 g | 20 | 230 °C | Weizen, Roggen, Hefe
+> Der Duft beim Backen holt alle in die Küche.
+@ Teig
+400 g Weizenmehl Type 1050
+100 g Roggenmehl Type 1150
+330 g Wasser, lauwarm
+12 g frische Hefe
+10 g Salz
+90 g Röstzwiebeln
+- Teig kneten | 12 | Alles außer den Zwiebeln 8 Minuten kneten, die Zwiebeln zuletzt kurz unterheben.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Formen | 10 | Oval formen und auf ein Blech setzen.
+- Stückgare | 40 | Gehen lassen. Ofen auf 230 °C aufheizen.
+- Backen | 42 | Einschneiden. 10 Minuten bei 230 °C mit Dampf, dann 32 Minuten bei 200 °C backen.
+! Mit selbst gebratenen Zwiebeln etwa 20 g weniger Wasser nehmen.
+
+# dinkel-schnell | Dinkelbrot ohne Gehzeit | 1 | 1 Kasten (30 cm) | 10 | 200 °C | Dinkel, Vollkorn, Hefe
+> Verrühren, in den kalten Ofen, fertig. Das Brot für spontane Tage.
+@ Teig
+500 g Dinkelvollkornmehl
+450 g Wasser, lauwarm
+25 g frische Hefe
+10 g Salz
+2 EL Apfelessig
+60 g Sonnenblumenkerne
+50 g Leinsamen
+- Teig rühren | 8 | Hefe im Wasser auflösen und alles zu einem weichen Teig verrühren.
+- Einfüllen | 2 | In die gefettete Form geben, glätten und mit Kernen bestreuen.
+- Backen | 65 | In den kalten Ofen stellen, auf 200 °C einschalten und 65 Minuten backen.
+! Die letzten 10 Minuten ohne Form backen, dann wird auch der Boden knusprig.
+
+# seelen | Schwäbische Seelen | 2 | 6 Stück | 25 | 250 °C | Dinkel, Weizen, Hefe
+> Oberschwabens Lieblingsgebäck mit Kümmel und Salz. Der Teig muss fast fließen.
+@ Teig
+350 g Dinkelmehl Type 630
+150 g Weizenmehl Type 550
+390 g Wasser
+6 g frische Hefe
+11 g Salz
+@ Belag
+1 EL grobes Salz
+1 EL Kümmel
+- Teig kneten | 15 | Mit 330 g Wasser 5 Minuten kneten, das restliche Wasser schluckweise zugeben.
+- Dehnen und falten | 90 | Dreimal im Abstand von 30 Minuten mit nassen Händen falten.
+- Kalt reifen | 720 | Abgedeckt in den Kühlschrank stellen.
+- Abstechen | 10 | Fläche und Hände nass machen, Teig daraufgeben, sechs lange Streifen abstechen und aufs Backpapier ziehen.
+- Ruhen lassen | 30 | Kurz entspannen lassen. Ofen mit Blech oder Stein auf 250 °C aufheizen.
+- Backen | 20 | Mit Salz und Kümmel bestreuen und mit viel Dampf kräftig backen.
+! Wasser statt Mehl auf der Arbeitsfläche, so bekommen Seelen ihre typische Haut.
+
+# genetztes-brot | Genetztes Brot | 3 | 2 Laibe | 30 | 250 °C | Weizen, Roggen, Hefe
+> Ein schwäbischer Klassiker mit Glanz. Der Laib wird mit nassen Händen aus der Schüssel gehoben.
+@ Vorteig
+150 g Weizenmehl Type 1050
+150 g Wasser
+1 g frische Hefe
+@ Hauptteig
+350 g Weizenmehl Type 1050
+120 g Roggenmehl Type 1150
+350 g Wasser
+6 g frische Hefe
+13 g Salz
+- Vorteig ansetzen | 720 | Verrühren und abgedeckt über Nacht reifen lassen.
+- Teig kneten | 18 | Alles 12 Minuten kneten, bis der weiche Teig Fäden zieht.
+- Dehnen und falten | 150 | Dreimal im Abstand von 40 Minuten falten, dann ruhen lassen. Ofen mit Stein auf 250 °C aufheizen.
+- Netzen | 5 | Eine Schüssel mit Wasser ausspülen, die Hälfte des Teigs hineingeben, mit nassen Händen drehen und direkt auf Backpapier kippen. Mit dem zweiten Stück wiederholen.
+- Backen | 50 | Sofort einschießen. 15 Minuten bei 250 °C, dann 35 Minuten bei 210 °C backen.
+- Abstreichen | 2 | Noch heiß mit Wasser bestreichen, damit die Kruste glänzt.
+! Die Laibe laufen anfangs breit und ziehen im Ofen hoch. Nicht nervös werden.
+
+# brezeln | Laugenbrezeln | 3 | 10 Stück | 45 | 220 °C | Weizen, Hefe
+> Auf schwäbische Art: dicker Bauch mit Schnitt, dünne knusprige Ärmchen.
+@ Teig
+500 g Weizenmehl Type 550
+270 g Wasser, kühl
+10 g frische Hefe
+30 g Butter
+11 g Salz
+@ Lauge
+1000 g Wasser
+40 g Natron
+@ Belag
+1 EL Brezelsalz
+- Teig kneten | 15 | Alles 10 Minuten zu einem festen, glatten Teig kneten.
+- Stockgare | 40 | Abgedeckt ruhen lassen.
+- Schlingen | 30 | In zehn Stücke teilen, zu 55 cm langen Strängen mit dicker Mitte rollen und zu Brezeln schlingen.
+- Ruhen lassen | 60 | 25 Minuten gehen lassen, dann 35 Minuten offen in den Kühlschrank stellen. Ofen auf 220 °C aufheizen.
+- Laugen | 15 | Wasser aufkochen, Natron löffelweise zugeben, es schäumt stark. Jede Brezel 30 Sekunden eintauchen.
+- Backen | 17 | Auf Backpapier legen, den Bauch waagerecht einschneiden, salzen und dunkelbraun backen.
+! Lauge und Aluminium vertragen sich nicht. Edelstahltopf und Backpapier verwenden.
+
+# kaisersemmeln | Kaisersemmeln | 2 | 10 Stück | 35 | 230 °C | Weizen, Hefe
+> Mit fünfteiligem Stern, von Hand geschlagen oder mit dem Stempel gedrückt.
+@ Teig
+500 g Weizenmehl Type 550
+290 g Wasser
+10 g frische Hefe
+10 g Salz
+10 g Butter
+5 g Backmalz oder Honig
+@ Außen
+2 EL Mohn
+- Teig kneten | 15 | Alles 10 Minuten glatt kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Formen | 25 | In zehn Stücke teilen, rund schleifen, 10 Minuten ruhen lassen. Flach drücken und mit dem Stempel den Stern eindrücken.
+- Stückgare | 45 | Mit dem Stern nach unten auf Mohn gehen lassen. Ofen auf 230 °C aufheizen.
+- Backen | 19 | Umdrehen und mit viel Dampf goldbraun backen.
+! Kein Stempel da? Mit einem Apfelteiler ohne ganz durchzudrücken klappt es auch.
+
+# partybrot | Partybrot | 1 | 1 Kranz aus 12 Brötchen | 35 | 200 °C | Weizen, Dinkel, Hefe
+> Ein Kranz aus Brötchen zum Abzupfen, jedes mit einer anderen Haube.
+@ Teig
+400 g Weizenmehl Type 550
+200 g Dinkelvollkornmehl
+370 g Wasser, lauwarm
+20 g frische Hefe
+12 g Salz
+30 g Olivenöl
+@ Außen
+2 EL Mohn
+2 EL Sesam
+2 EL Kürbiskerne
+2 EL Haferflocken
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Formen | 25 | In 12 Stücke teilen, rund schleifen, anfeuchten und in verschiedene Saaten tauchen. Dicht an dicht als Kranz auf ein Blech setzen.
+- Stückgare | 35 | Gehen lassen. Ofen auf 200 °C aufheizen.
+- Backen | 28 | Mit Dampf goldbraun backen.
+! Am Vorabend formen, kühl stellen und kurz vor dem Fest backen.
+
+# hefezopf | Hefezopf | 1 | 1 Zopf | 30 | 180 °C | Weizen, Hefe
+> Der Zopf für Ostern, Sonntage und alle Tage dazwischen.
+@ Teig
+500 g Weizenmehl Type 550
+230 g Milch, lauwarm
+20 g frische Hefe
+75 g Zucker
+75 g Butter, weich
+1 Ei
+6 g Salz
+@ Zum Bestreichen
+1 Eigelb
+2 EL Milch
+3 EL Mandelblättchen
+- Teig kneten | 18 | Hefe in der Milch auflösen. Alles 10 Minuten kneten, die Butter erst nach der Hälfte zugeben.
+- Stockgare | 75 | Abgedeckt gehen lassen, bis sich der Teig verdoppelt hat.
+- Flechten | 15 | In drei Stücke teilen, zu Strängen rollen und locker flechten.
+- Stückgare | 40 | Gehen lassen. Ofen auf 180 °C aufheizen.
+- Backen | 32 | Bestreichen, mit Mandeln bestreuen und goldbraun backen.
+! Zweimal bestreichen, vor und nach dem Gehen, gibt den schönsten Glanz.
+
+# rosinenstuten | Rosinenstuten | 1 | 1 Laib | 25 | 180 °C | Weizen, Hefe
+> Mit Butter ein Frühstück, mit Käse ein Abendbrot.
+@ Teig
+500 g Weizenmehl Type 550
+250 g Milch, lauwarm
+20 g frische Hefe
+60 g Zucker
+70 g Butter, weich
+1 Ei
+6 g Salz
+200 g Rosinen
+- Rosinen einweichen | 20 | In heißem Wasser quellen lassen und gut abtropfen.
+- Teig kneten | 15 | Alles außer den Rosinen 10 Minuten kneten, dann die Rosinen unterheben.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Formen | 10 | Rund formen und aufs Blech setzen. Rosinen an der Oberfläche nach innen drücken.
+- Stückgare | 40 | Gehen lassen. Ofen auf 180 °C aufheizen.
+- Backen | 40 | Mit Milch bestreichen und backen. Bei Bedarf nach 25 Minuten abdecken.
+! Abgeriebene Zitronenschale im Teig macht ihn frischer.
+
+# brioche | Brioche à tête | 3 | 12 Stück | 40 | 190 °C | Weizen, Hefe
+> Kleine französische Butterbrote mit Köpfchen.
+@ Teig
+400 g Weizenmehl Type 550
+60 g Milch
+15 g frische Hefe
+4 Eier
+50 g Zucker
+8 g Salz
+200 g Butter, weich
+@ Zum Bestreichen
+1 Eigelb
+1 EL Milch
+- Teig kneten | 30 | Alles außer der Butter 10 Minuten kneten. Butter löffelweise einarbeiten, bis der Teig glänzt.
+- Stockgare | 60 | Abgedeckt bei Raumtemperatur ruhen lassen.
+- Kalt reifen | 720 | Über Nacht in den Kühlschrank stellen.
+- Formen | 25 | In zwölf Stücke teilen, von jedem ein kleines Köpfchen fast abdrehen, in gebutterte Förmchen setzen und das Köpfchen in die Mitte drücken.
+- Stückgare | 90 | Warm gehen lassen. Ofen auf 190 °C aufheizen.
+- Backen | 17 | Bestreichen und goldbraun backen.
+! Ein Muffinblech ersetzt die gewellten Förmchen.
+
+# challah | Challah | 2 | 1 Zopf | 35 | 180 °C | Weizen, Hefe
+> Das jüdische Zopfbrot zum Schabbat, traditionell ohne Milch und Butter.
+@ Teig
+500 g Weizenmehl Type 550
+190 g Wasser, lauwarm
+15 g frische Hefe
+2 Eier
+50 g Honig
+50 g Sonnenblumenöl
+9 g Salz
+@ Zum Bestreichen
+1 Ei
+2 EL Sesam
+- Teig kneten | 15 | Alles 10 Minuten zu einem glatten Teig kneten.
+- Stockgare | 90 | Abgedeckt gehen lassen, bis sich der Teig verdoppelt hat.
+- Flechten | 20 | In vier oder sechs Stränge teilen und flechten.
+- Stückgare | 50 | Gehen lassen. Ofen auf 180 °C aufheizen.
+- Backen | 32 | Mit verquirltem Ei bestreichen, mit Sesam bestreuen und tief goldbraun backen.
+! Reste ergeben den besten French Toast.
+
+# zupfbrot | Kräuter-Zupfbrot | 1 | 1 runde Form (26 cm) | 30 | 190 °C | Weizen, Hefe
+> Mit Kräuterbutter gefaltet. Auf dem Grillabend immer zuerst weg.
+@ Teig
+500 g Weizenmehl Type 550
+290 g Wasser, lauwarm
+15 g frische Hefe
+10 g Salz
+30 g Olivenöl
+@ Füllung
+130 g Butter, weich
+1 Bund Petersilie
+1 Bund Schnittlauch
+2 Knoblauchzehen
+1/2 TL Salz
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen. Kräuter und Knoblauch fein hacken und mit Butter und Salz verrühren.
+- Füllen und falten | 20 | Teig ausrollen, bestreichen und in 6 cm breite Streifen schneiden. Ziehharmonikaartig falten und dicht in die Form stellen.
+- Stückgare | 35 | Gehen lassen. Ofen auf 190 °C aufheizen.
+- Backen | 35 | Goldbraun backen und warm servieren.
+! Etwas geriebener Käse zwischen den Falten schadet nie.
+
+# pide | Türkisches Fladenbrot | 1 | 2 Fladen | 20 | 240 °C | Weizen, Hefe
+> Mit Fingermuster, Sesam und Schwarzkümmel. Innen wolkig weich.
+@ Teig
+500 g Weizenmehl Type 550
+340 g Wasser, lauwarm
+15 g frische Hefe
+10 g Zucker
+10 g Salz
+25 g Olivenöl
+@ Belag
+1 Eigelb
+2 EL Joghurt
+2 EL Sesam
+1 EL Schwarzkümmel
+- Teig kneten | 12 | Alles 8 Minuten zu einem weichen Teig kneten.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Formen | 10 | Halbieren, rund formen und nach kurzer Pause mit den Händen flach drücken.
+- Stückgare | 25 | Gehen lassen. Ofen mit Blech auf 240 °C aufheizen.
+- Backen | 14 | Mit Eigelb und Joghurt bestreichen, mit den Fingern ein Gitter eindrücken, bestreuen und backen.
+! Nach dem Backen in ein Tuch wickeln, dann bleibt der Fladen weich.
+
+# pita | Pita | 1 | 8 Stück | 25 | 250 °C | Weizen, Hefe
+> Bläht sich im heißen Ofen zur Tasche auf. Zuschauen lohnt sich.
+@ Teig
+400 g Weizenmehl Type 550
+250 g Wasser, lauwarm
+10 g frische Hefe
+8 g Salz
+20 g Olivenöl
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen. Ofen mit Stein oder Blech auf 250 °C aufheizen.
+- Ausrollen | 15 | In acht Kugeln teilen, 5 Minuten ruhen lassen und 5 mm dick rund ausrollen.
+- Ruhen lassen | 15 | Die Fladen abgedeckt entspannen lassen.
+- Backen | 12 | In zwei Portionen je 4 bis 6 Minuten backen, bis sie sich aufblähen.
+! Falten im Teig verhindern die Tasche. Die Fladen glatt und gleichmäßig ausrollen.
+
+# naan | Naan | 1 | 8 Stück | 25 | Pfanne | Weizen, Hefe
+> Aus der sehr heißen Pfanne, mit dunklen Blasen und Butter.
+@ Teig
+400 g Weizenmehl Type 550
+150 g Naturjoghurt
+130 g Wasser, lauwarm
+8 g frische Hefe
+10 g Zucker
+8 g Salz
+20 g Rapsöl
+@ Zum Bestreichen
+40 g Butter
+1 Knoblauchzehe
+2 EL Koriander, gehackt
+- Teig kneten | 10 | Alles 6 Minuten zu einem weichen Teig kneten.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Ausrollen | 10 | In acht Stücke teilen und länglich ausrollen.
+- Backen | 20 | In einer sehr heißen, trockenen Pfanne je Seite 1 bis 2 Minuten backen. Mit Knoblauchbutter bestreichen und mit Koriander bestreuen.
+! Mit Deckel auf der Pfanne gehen die Blasen besser auf.
+
+# simit | Simit | 2 | 8 Stück | 35 | 220 °C | Weizen, Hefe
+> Sesamringe wie vom Straßenstand in Istanbul.
+@ Teig
+500 g Weizenmehl Type 550
+290 g Wasser, lauwarm
+12 g frische Hefe
+10 g Zucker
+10 g Salz
+30 g Sonnenblumenöl
+@ Außen
+80 g Traubensirup (Pekmez)
+80 g Wasser
+180 g Sesam, geröstet
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Ringe formen | 25 | In 16 Stücke teilen, zu langen Strängen rollen, je zwei verdrehen und zum Ring schließen.
+- Tauchen | 10 | Ringe in verdünnten Sirup tauchen und rundum in Sesam wälzen.
+- Stückgare | 25 | Gehen lassen. Ofen auf 220 °C aufheizen.
+- Backen | 18 | Backen, bis der Sesam tief goldbraun ist.
+! Statt Traubensirup geht Rübensirup, etwas dünner angerührt.
+
+# bagels | Bagels | 2 | 8 Stück | 35 | 220 °C | Weizen, Hefe
+> Erst kochen, dann backen. Daher kommt der zähe, glänzende Biss.
+@ Teig
+500 g Weizenmehl Type 550
+280 g Wasser, lauwarm
+8 g frische Hefe
+15 g Honig
+10 g Salz
+@ Kochwasser
+2000 g Wasser
+1 EL Honig
+@ Außen
+3 EL Mohn
+3 EL Sesam
+- Teig kneten | 15 | Alles 10 Minuten zu einem festen Teig kneten.
+- Stockgare | 60 | Abgedeckt gehen lassen.
+- Ringe formen | 15 | In acht Stücke teilen, rund schleifen, mit dem Daumen ein Loch drücken und auf 4 cm weiten.
+- Stückgare | 25 | Gehen lassen. Ofen auf 220 °C aufheizen und das Kochwasser mit Honig erhitzen.
+- Kochen | 10 | Bagels portionsweise je Seite 45 Sekunden ziehen lassen, abtropfen und in Saaten drücken.
+- Backen | 20 | Goldbraun backen.
+! Über Nacht im Kühlschrank gereift bekommen sie kleine Bläschen auf der Kruste.
+
+# english-muffins | English Muffins | 1 | 10 Stück | 30 | Pfanne | Weizen, Hefe
+> Kommen aus der Pfanne, nicht aus dem Ofen. Mit der Gabel aufbrechen und toasten.
+@ Teig
+450 g Weizenmehl Type 550
+300 g Milch, lauwarm
+10 g frische Hefe
+30 g Butter, weich
+10 g Zucker
+9 g Salz
+@ Außen
+4 EL Maisgrieß
+- Teig kneten | 15 | Alles 8 Minuten zu einem weichen Teig kneten.
+- Stockgare | 75 | Abgedeckt gehen lassen.
+- Ausstechen | 15 | Teig 2 cm dick ausrollen, Kreise von 8 cm ausstechen und auf Maisgrieß legen.
+- Stückgare | 30 | Abgedeckt gehen lassen.
+- Backen | 30 | In einer trockenen Pfanne bei kleiner Hitze je Seite 7 bis 8 Minuten backen.
+! Werden sie außen zu schnell braun, zehn Minuten bei 160 °C im Ofen nachbacken.
+
+# soda-bread | Irish Soda Bread | 1 | 1 Laib, etwa 850 g | 10 | 200 °C | Weizen, Vollkorn, Ohne Hefe
+> In einer Stunde fertig, ganz ohne Hefe. Natron und Buttermilch genügen.
+@ Teig
+300 g Weizenvollkornmehl
+200 g Weizenmehl Type 550
+400 g Buttermilch
+8 g Natron
+9 g Salz
+15 g Honig
+- Teig mischen | 8 | Ofen auf 200 °C aufheizen. Trockenes mischen, Buttermilch und Honig zugeben und nur kurz zusammenfügen.
+- Formen | 2 | Zu einem runden Laib drücken, aufs Blech setzen und ein tiefes Kreuz einschneiden.
+- Backen | 45 | Sofort backen, denn das Natron wirkt nur einmal. {klopf}
+! Nicht kneten. Je kürzer der Teig berührt wird, desto zarter das Brot.
+
+# cornbread | Cornbread | 1 | 12 Stücke | 10 | 200 °C | Mais, Ohne Hefe
+> Aus der Eisenpfanne, wie in den Südstaaten. Zu Chili, Suppe und Bohnen.
+@ Teig
+200 g Maisgrieß, fein
+150 g Weizenmehl Type 405
+300 g Buttermilch
+2 Eier
+80 g Butter, flüssig
+40 g Honig
+2 TL Backpulver
+1/2 TL Natron
+7 g Salz
+- Teig rühren | 10 | Ofen mit einer 25-cm-Eisenpfanne auf 200 °C aufheizen. Flüssiges und Trockenes getrennt mischen, dann kurz verrühren.
+- Backen | 25 | Etwas Butter in der heißen Pfanne schmelzen, Teig einfüllen und backen, bis ein Holzstäbchen sauber bleibt.
+! Mais aus der Dose oder gehackte Jalapeños machen es saftiger.
+
+# grissini | Grissini | 1 | 30 Stück | 30 | 190 °C | Weizen, Hefe
+> Knusprige Stangen aus Turin. Halten sich zwei Wochen, theoretisch.
+@ Teig
+400 g Weizenmehl Type 550
+210 g Wasser, lauwarm
+8 g frische Hefe
+8 g Salz
+50 g Olivenöl
+@ Außen
+3 EL Hartweizengrieß
+1 TL grobes Salz
+- Teig kneten | 12 | Alles 8 Minuten glatt kneten.
+- Stockgare | 60 | Teig als Rechteck auf Grieß legen, mit Öl bestreichen und abgedeckt gehen lassen. Ofen auf 190 °C aufheizen.
+- Schneiden und ziehen | 20 | Fingerbreite Streifen schneiden, jeden auf Blechlänge ziehen und mit Salz bestreuen.
+- Backen | 20 | Goldbraun und trocken backen.
+! Auf dem Blech auskühlen lassen, dabei werden sie richtig knusprig.
+
+# tortillas | Weizentortillas | 1 | 10 Stück | 25 | Pfanne | Weizen, Ohne Hefe
+> Das schnellste Fladenbrot der Welt, weich genug zum Rollen.
+@ Teig
+350 g Weizenmehl Type 405
+180 g Wasser, heiß
+50 g Rapsöl
+7 g Salz
+- Teig kneten | 10 | Mehl und Salz mischen, Öl und heißes Wasser zugeben und 5 Minuten glatt kneten.
+- Ruhen lassen | 30 | Abgedeckt entspannen lassen, sonst zieht sich der Teig zusammen.
+- Ausrollen | 15 | In zehn Kugeln teilen und sehr dünn ausrollen.
+- Backen | 15 | In der heißen, trockenen Pfanne je Seite 40 Sekunden backen.
+! Sofort in ein Tuch stapeln. Der eigene Dampf hält sie weich.

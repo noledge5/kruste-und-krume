@@ -9,6 +9,7 @@ const laden=()=>bereit??=(async()=>{
 const malen=(src,w,h)=>new Promise((ok,nein)=>{const i=new Image;i.onload=()=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(i,0,0,w,h);ok(c)};i.onerror=nein;i.src=src});
 const bild=id=>bildCache[id]??=b64(`bilder/${id}.jpg`);
 const sym=(n,f)=>iconCache[n+f]??=malen('data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="${f}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${SYMBOLE[n]}</svg>`),96,96).then(c=>c.toDataURL());
+const gesicht=g=>iconCache['h'+g]??=malen(`bilder/henni-${g}.webp`,420,420).then(c=>c.toDataURL('image/png'));
 const feld=(k,mw,mh)=>iconCache['m'+k+mw+mh]??=(()=>{const g=MUSTER[k][0]*.11,W=Math.round(mw*8),H=Math.round(mh*8);return malen('data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${mw} ${mh}"><defs><pattern id="p" width="${g}" height="${g}" patternUnits="userSpaceOnUse"><g transform="scale(.11)" fill="none" stroke="#fff" stroke-width="1.5" stroke-opacity=".5">${MUSTER[k][1]}</g></pattern></defs><rect width="100%" height="100%" fill="#1b3667"/><rect width="100%" height="100%" fill="url(#p)"/></svg>`),W,H).then(c=>c.toDataURL('image/jpeg',.9))})();
 const BLAU=[27,54,103],TINTE=[23,35,60],LEISE=[81,96,126],LINIE=[205,215,231];
 const F={t:['Grenze','normal'],n:['Alegreya','normal'],b:['Alegreya','bold']};
@@ -31,7 +32,7 @@ async function seite(d,r,faktor){
  for(const[ic,a,b]of werte(r)){const x=sp[i],w=(sp[i+1]||198)-x-11;d.addImage(await sym(ic,'#1b3667'),'PNG',x,K+7,8,8,ic,'FAST');text(a,x+10,K+10,'n',9.5,LEISE);const l=teile(b,w,'b',11);l.forEach((q,j)=>text(q,x+10,K+14.500+j*4.300,'b',11,TINTE));wh=Math.max(wh,l.length);i++}
  const oben=K+22+(wh-1)*4.300;d.setDrawColor(...LINIE);d.setLineWidth(.3);d.line(14,oben,196,oben);
  // Tipp unten
- const tz=teile(r.p,158,'n',11.500),th=13+tz.length*4.800,ty=283-th;
+ const tz=teile(r.p,76,'n',11),hz=teile(HENNI[r.id][2],45,'b',10.5),th=Math.max(27,13+tz.length*4.6),ty=284-th;
  // Spalten: größte Schrift suchen, die passt
  const zut=async(s,echt)=>{let y=oben+10;const X=14,W=61;if(echt)text('Zutaten',X,y,'t',20,BLAU);y+=3;
   for(const[gr,zs]of r.z){y+=6.500*s;if(echt){text(gr,X,y,'t',14*s,BLAU);d.setDrawColor(...BLAU);d.setLineWidth(.4);d.line(X,y+1.500,X+W,y+1.500)}y+=1.800;
@@ -45,15 +46,19 @@ async function seite(d,r,faktor){
    y+=4.700*s;l.forEach((a,m)=>{if(echt)text(a,T,y+m*lh,'n',11*s,TINTE)});y+=(l.length-1)*lh+3.400*s});return y};
  let s1=1.16,s2=1.16;while(s1>.7&&await zut(s1)>ty-3)s1-=.03;while(s2>.7&&zub(s2)>ty-3)s2-=.03;
  await zut(s1,1);zub(s2,1);
- d.setFillColor(...BLAU);d.rect(14,ty,182,th,'F');d.addImage(await sym('tipp','#ffffff'),'PNG',19,ty+4,9,9,'tippw','FAST');
- text('Gut zu wissen',33,ty+7.500,'t',14,[255,255,255]);tz.forEach((l,j)=>text(l,33,ty+13+j*4.800,'n',11.500,[255,255,255]));
- text('Kruste und Krume',14,290.500,'t',11,BLAU);text(KAP[r.k][0],196,290.500,'n',10,LEISE,{align:'right'});
+ d.setFillColor(...BLAU);d.rect(14,ty,100,th,'F');d.addImage(await sym('tipp','#ffffff'),'PNG',19,ty+4,9,9,'tippw','FAST');
+ text('Gut zu wissen',33,ty+7.500,'t',14,[255,255,255]);tz.forEach((l,j)=>text(l,33,ty+13+j*4.6,'n',11,[255,255,255]));
+ {const[ge,ar]=HENNI[r.id],hb=hz.length*4.4+7,by=ty+(th-hb)/2;d.addImage(await gesicht(ge),'PNG',117,ty+th-27,27,27,'henni'+ge,'FAST');d.setFillColor(255,255,255);d.setDrawColor(...BLAU);d.setLineWidth(.6);
+  if(ar==='d'){d.circle(145,by+hb-2,1.5,'FD');d.circle(142.6,by+hb+1.6,.9,'FD')}else d.triangle(148.5,by+hb/2-2.4,148.5,by+hb/2+2.4,143.6,by+hb/2+2.6,'FD');
+  d.roundedRect(147,by,49,hb,ar==='d'?6:3.5,ar==='d'?6:3.5,'FD');if(ar!=='d'){d.setFillColor(255,255,255);d.rect(146.9,by+hb/2-1.9,1,4,'F')}
+  hz.forEach((l,j)=>text(l,150,by+6.6+j*4.4,'b',10.5,TINTE))}
+ text('Kruste und Krume: Backen mit Henni',14,291,'t',11,BLAU);text(KAP[r.k][0],196,291,'n',10,LEISE,{align:'right'});
 }
 async function deckblatt(d,rs){
  d.setFillColor(20,40,79);d.rect(0,0,210,297,'F');
  const c=await malen('bilder/titel.jpg',1800,1201),k=document.createElement('canvas');k.width=1000;k.height=1000;k.getContext('2d').drawImage(c,700,130,1070,1070,0,0,1000,1000);
  const w=140;d.addImage(k.toDataURL('image/jpeg',.86),'JPEG',210-w,0,w,w);
- d.setFont(...F.t);d.setTextColor(255,255,255);d.setFontSize(64);d.text(['Mein','Backheft'],16,166,{lineHeightFactor:.85});
+ d.setFont(...F.t);d.setTextColor(255,255,255);d.setFontSize(64);d.text(['Mein','Backheft'],16,166,{lineHeightFactor:.85});d.setFontSize(20);d.text('Kruste und Krume: Backen mit Henni',16,197);d.addImage(await gesicht('sieg'),'PNG',12,62,62,62,'hennisieg','FAST');
  d.setFont(...F.n);const zwei=rs.length>14,gr=rs.length>28?9:13,h=gr*.46,n=zwei?Math.ceil(rs.length/2):rs.length;d.setFontSize(gr);
  rs.forEach((r,i)=>{const sp=Math.floor(i/n),x=16+sp*92;d.text(r.n,x,206+(i%n)*h);d.text(String(i+2),x+80,206+(i%n)*h,{align:'right'})});
 }

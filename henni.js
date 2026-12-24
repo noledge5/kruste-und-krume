@@ -116,14 +116,10 @@ window.HENNI_LEER=['bock','Hier ist nichts. Ich habe zweimal geguckt.','korb','I
 const HN={finger:'hebt den Finger',stur:'verschränkt die Arme',schrei:'schreit',bock:'langweilt sich',nase:'hält sich die Nase zu',knet:'knetet Teig',klau:'schleicht mit einem Brot davon',lach:'kugelt sich vor Lachen',voll:'hat den Mund voll'};
 // Ein Strip: Bild 1 Henni spricht, Bild 2 Socke denkt
 window.strip=([h,a,s,b],k='')=>`<figure class="strip ${k}"><div class="bild rede"><p>${a}</p><img src="bilder/comic-${h}.webp" alt="Henni ${HN[h]}." width="420" height="420"></div><div class="bild denk"><p>${b}</p><img src="bilder/socke-${s}.webp" alt="Kater Socke denkt." width="420" height="420"></div></figure>`;
-// Trickfilme: laufen stumm und nur, solange sie zu sehen sind; bei reduzierter Bewegung per Antippen
+// Trickfilme als animierte Bilder: laufen immer von selbst, auch im Stromsparmodus. Antippen hält an.
 const FILME={knet:'Henni knetet so wild, dass Socke eine Ladung Mehl abbekommt.',schlaf:'Socke schläft auf einem Brot, das langsam aufgeht.',klau:'Henni schleicht mit einem riesigen Brot davon, Socke schaut zu.',kohle:'Henni hält einen verkohlten Laib auf dem Blech, Socke rückt ein Stück weg.',schnecken:'Die Zimtschnecken verschwinden vom Blech, daneben sitzt Socke mit dicken Backen.',plopp:'Der Sauerteig im Glas macht Plopp und Socke springt vor Schreck in die Luft.',leer:'Socke sitzt allein in einem leeren Brotkorb und seufzt.'};
-window.film=k=>`<video class="film" data-film src="filme/${k}.mp4" poster="filme/${k}.jpg" width="960" height="540" muted loop playsinline preload="none" tabindex="0" aria-label="${FILME[k]} Antippen hält den Film an."></video>`;
-const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const schau=new IntersectionObserver(e=>e.forEach(x=>{const v=x.target;if(x.isIntersecting&&!ruhig&&!v.dataset.halt)v.play().catch(()=>{});else v.pause()}),{threshold:.35});
-const suchen=()=>document.querySelectorAll('[data-film]:not([data-an])').forEach(v=>{v.dataset.an=1;v.muted=true;schau.observe(v)});
-new MutationObserver(suchen).observe(document.body,{childList:true,subtree:true});
-const um=v=>{if(v.paused){delete v.dataset.halt;v.play().catch(()=>{})}else{v.dataset.halt=1;v.pause()}};
+window.film=k=>`<img class="film" data-film="${k}" src="filme/${k}.webp" width="800" height="450" loading="lazy" tabindex="0" role="button" aria-pressed="false" alt="${FILME[k]}" title="Antippen hält den Film an">`;
+const um=v=>{const halt=v.getAttribute('aria-pressed')!=='true';v.setAttribute('aria-pressed',halt);v.src=`filme/${v.dataset.film}.${halt?'jpg':'webp'}`};
 document.addEventListener('click',e=>{const v=e.target.closest('[data-film]');if(v)um(v)});
 document.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&e.target.matches?.('[data-film]')){e.preventDefault();um(e.target)}});
 }

@@ -53,7 +53,7 @@ function zeichne(){
  const da=R.filter(r=>(!nurMerk||merk.has(r.id))&&fs.every(f=>f[3](r))&&w.every(x=>heu[r.id].includes(x)));
  const roh=!fs.length&&!w.length&&!nurMerk;
  $$('#chips .chip').forEach(c=>c.setAttribute('aria-pressed',fs.some(f=>f[0]===c.dataset.f)));
- $('#treffer').innerHTML=roh?'':`${da.length} ${da.length===1?'Rezept':'Rezepte'}${nurMerk?' gemerkt':''} <button data-leeren>Alle anzeigen</button>${nurMerk&&da.length?'<button data-heft>Als Backheft speichern (PDF)</button>':''}`;
+ $('#treffer').innerHTML=roh?'':`${da.length} ${da.length===1?'Rezept':'Rezepte'}${nurMerk?' gemerkt':''} <button data-leeren>Alle anzeigen</button>${nurMerk&&da.length&&speicherbar?'<button data-heft>Als Backheft speichern (PDF)</button>':''}`;
  $('#liste').innerHTML=roh?
   `<nav class="kapitel" aria-label="Kapitel">${Object.entries(KAP).map(([k,v])=>`<a href="#kapitel-${k}"><img src="bilder/${v[2]}.jpg" alt="" width="680" height="680"><span>${v[0]}<small>${R.filter(r=>r.k===k).length} Rezepte</small></span></a>`).join('')}</nav>`+
   Object.entries(KAP).map(([k,v])=>`<section id="kapitel-${k}"><div class="band">${druck(k)}<div><h2>${v[0]}</h2><p>${v[1]}</p></div></div><div class="regal">${R.filter(r=>r.k===k).map((r,i)=>karte(r,!i)).join('')}</div></section>`).join('')
@@ -93,12 +93,16 @@ let plan;
 const RUHE=/gare|reif|ruh|gehen|Auskühlen|Akklim|Sauerteig|Vorteig|einweichen|Gare/i;
 const art=s=>/^Backen/.test(s[0])?'ofen':s[1]>40||RUHE.test(s[0])&&s[1]>24?'':'hand';
 const imKasten=!!window.claude;
+// Im Artefakt dürfen fremde Besucher nichts speichern: dann führt der Knopf zum PDF auf der Webseite.
+const WEB='https://noledge5.github.io/kruste-und-krume/';let speicherbar=true;
+const pdfKnopf=r=>speicherbar?`<button class="knopf voll" data-pdf="${r.id}">${icon('blatt')}Als PDF speichern</button>`:`<a class="knopf voll" data-pdfweb href="${WEB}#${r.id}">${icon('blatt')}PDF auf der Webseite</a>`;
+if(imKasten&&claude.use)claude.use('downloads').catch(()=>null).then(d=>{if(d)return;speicherbar=false;$$('[data-heft]').forEach(b=>b.remove());const b=$('.tun [data-pdf]');if(b)b.outerHTML=pdfKnopf(NACH[b.dataset.pdf])});
 function rezept(r){
  FAKTOR=1;const ab=viertel();plan={modus:'start',start:summe(r)<200?ab:guterStart(r,ab)};
  const i=R.indexOf(r),v=R[(i+R.length-1)%R.length],n=R[(i+1)%R.length];
  $('#rezept').innerHTML=`<div class="doppel"><div class="links"><div class="klebt"><a class="zurueck" href="#rezepte" data-zurueck>${icon('links')}Alle Rezepte</a><div class="foto"><img src="bilder/${r.id}.jpg" alt="${r.n}" width="680" height="680"></div><div class="kopftext"><h1>${r.n}</h1><p>${r.x}</p></div></div></div>
  <div class="rechts"><dl class="werte">${werte(r).map(w=>`<div>${icon(w[0])}<dt>${w[1]}</dt><dd>${w[2]}</dd></div>`).join('')}</dl>
- <div class="tun"><button class="knopf voll" data-pdf="${r.id}">${icon('blatt')}Als PDF speichern</button>${imKasten?'':`<button class="knopf" data-druck>${icon('druck')}Drucken</button>`}<button class="knopf" data-merk="${r.id}" aria-pressed="${merk.has(r.id)}">${icon('herz')}<span>${merk.has(r.id)?'Gemerkt':'Merken'}</span></button></div>
+ <div class="tun">${pdfKnopf(r)}${imKasten?'':`<button class="knopf" data-druck>${icon('druck')}Drucken</button>`}<button class="knopf" data-merk="${r.id}" aria-pressed="${merk.has(r.id)}">${icon('herz')}<span>${merk.has(r.id)?'Gemerkt':'Merken'}</span></button></div>
  <div class="zeile"><h2>Zutaten</h2><div class="menge" role="group" aria-label="Menge">${[.5,1,1.5,2].map(f=>`<button data-f="${f}" aria-pressed="${f===1}">${bruch(f)}×</button>`).join('')}</div></div><div class="gruppen" id="zutaten"></div>
  <div class="zubereitung"><h2>Zubereitung</h2><div class="plan"><h3>Wann soll es losgehen?</h3><div class="planfeld"><select id="modus" aria-label="Bezugspunkt"><option value="start">Ich fange an</option><option value="ende">Fertig sein soll es</option></select><input type="datetime-local" id="zeit" step="900" aria-label="Datum und Uhrzeit"><button class="knopf" data-tag>Ohne Nachtschicht</button></div><p class="plansatz" id="plansatz" aria-live="polite"></p><div class="balken" aria-hidden="true">${r.s.map(s=>`<i class="${art(s)}" style="flex:${Math.sqrt(s[1]).toFixed(1)}"></i>`).join('')}</div><div class="legende"><span style="--f:var(--stark)">Hand anlegen</span><span style="--f:var(--linie)">Der Teig ruht</span><span style="--f:#c97a2b">Im Ofen oder in der Pfanne</span></div></div>
  <ol class="schritte">${r.s.map((s,j)=>`<li><button class="nr" aria-pressed="false" aria-label="Schritt ${j+1} erledigt">${j+1}</button><div><h3>${s[0]}</h3><p class="wann"><b class="druckfehlt"></b>${dauer(s[1])}</p><p>${s[2]}</p></div></li>`).join('')}</ol>

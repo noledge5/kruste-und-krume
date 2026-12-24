@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Kruste und Krume: Backen mit Henni</title>
-<meta name="claude:search" content="Ein deutschsprachiges Brotbackbuch als Webseite mit 90 Rezepten: 60 mit Sauerteig, 30 Klassiker. Man sucht und filtert Rezepte, rechnet Mengen um, plant Backzeiten, speichert Rezepte als PDF und liest eine Backschule. Die Comicfigur Henni gibt freche Kommentare ab. Indigoblaue Blaudruck-Muster und große Brotfotos. Backbuch, Kochbuch, Rezeptsammlung.">
+<meta name="claude:search" content="Ein deutschsprachiges Brotbackbuch als Webseite mit 90 Rezepten: 60 mit Sauerteig, 30 Klassiker. Man sucht und filtert Rezepte, rechnet Mengen um, plant Backzeiten, speichert Rezepte als PDF und liest eine Backschule. Henni und Kater Socke kommentieren jedes Rezept in einem kleinen Comicstrip. Indigoblaue Blaudruck-Muster und große Brotfotos. Backbuch, Kochbuch, Rezeptsammlung.">
 <meta name="description" content="90 Brote zum Nachbacken: 60 mit Sauerteig, 30 Klassiker. Mit Zeitplan, Mengenrechner und Druckblatt.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#14284f">
@@ -27,13 +27,22 @@
     <img src="bilder/titel.jpg" width="1800" height="1201" alt="Großer Sauerteiglaib mit aufgerissener Kruste auf blauem Leinen, daneben ein Glas Sauerteig">
     <div class="titeltext">
       <h1>Kruste<br>und Krume</h1>
-      <p class="unter">Backen mit Henni</p>
+      <p class="unter">Backen mit Henni und Kater Socke</p>
       <p class="worum">90 Brote zum Nachbacken: 60 mit Sauerteig und 30 Klassiker, die jeder kennt.</p>
       <div class="knoepfe">
         <a class="knopf hell" href="#rezepte">Rezept aussuchen</a>
         <a class="knopf rand" href="#grundlagen">Zur Backschule</a>
       </div>
-      <div id="henni-start"></div>
+    </div>
+  </section>
+
+  <section class="wahl" id="wahl" aria-label="Der Strip des Tages">
+    <div id="tagesstrip" aria-live="polite"></div>
+    <div class="wahl-text">
+      <h2>Keine Idee, was du backen sollst?</h2>
+      <p>Henni hat zu allem eine Meinung. Socke auch, aber er sagt sie nicht.</p>
+      <div class="knoepfe"><button class="knopf voll" data-wahl>Henni, such was aus!</button><button class="knopf" data-strip>Noch ein Strip</button></div>
+      <div id="wahl-aus"></div>
     </div>
   </section>
 
@@ -54,7 +63,7 @@
 <footer class="fuss">
   <div>
     <p class="fussmarke">Kruste und Krume</p>
-    <p>Backen mit Henni</p>
+    <p>Backen mit Henni und Kater Socke</p>
     <p>Eigenständig formulierte Rezepte. Zeiten und Temperaturen sind Richtwerte: Mehl, Raumwärme und Ofen haben immer mit das Sagen.</p>
     <p>Die Fotos sind KI-generierte Beispielbilder. Dein Brot darf anders aussehen.</p>
   </div>

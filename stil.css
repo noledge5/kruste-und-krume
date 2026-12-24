@@ -215,30 +215,31 @@ section[id^=kapitel]{scroll-margin-top:126px}@media(max-width:760px){section[id^
 @media(max-width:380px){.kopf nav a{font-size:15px;padding-inline:4px}.marke{font-size:18px}}
 @media print{.inhalt{display:none}}
 
-/* Henni */
-.henni{display:flex;align-items:center;gap:20px}
-.kopfbild{flex:none;border:0;background:none;padding:0;width:var(--h,150px);height:var(--h,150px);filter:drop-shadow(0 3px 5px #0004);border-radius:20px}
-.kopfbild img{width:100%;height:100%;pointer-events:none}
-.henni .blase{position:relative;background:#fff;color:#14284f;border:3px solid #14284f;border-radius:20px;padding:12px 18px 14px;font:600 21px/1.18 Grenze,serif;max-width:360px;margin:0;text-wrap:pretty}
-.sagt .blase::before{content:"";position:absolute;left:-12px;top:calc(50% - 4px);width:18px;height:18px;background:#fff;border:solid #14284f;border-width:0 0 3px 3px;transform:rotate(45deg) skew(12deg,12deg)}
-.denkt .blase{border-radius:34px}
-.denkt .blase::before,.denkt .blase::after{content:"";position:absolute;background:#fff;border:3px solid #14284f;border-radius:50%}
-.denkt .blase::before{width:17px;height:17px;left:-11px;bottom:-7px}.denkt .blase::after{width:10px;height:10px;left:-20px;bottom:-15px}
-.titeltext{top:0;bottom:0;transform:none;display:flex;flex-direction:column;justify-content:center;pointer-events:none}.titeltext>*{pointer-events:auto}
-.titel .unter{font:600 clamp(30px,3vw,44px)/1 Grenze,serif;margin:14px 0 0;color:var(--kruste)}.titel .worum{margin:18px 0 22px}
-#henni-start{--h:138px;margin-top:22px}
-.reihe{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-right:clamp(16px,4vw,48px)}
-.reihe .henni{--h:158px;margin-block:14px}.reihe .blase{max-width:290px;font-size:20px}
-.wahl{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;padding:26px clamp(16px,4vw,48px);background:var(--dunst)}
-.wahl .blase{max-width:300px}#wahl-aus a{display:flex;align-items:center;gap:16px;text-decoration:none;font:600 26px/1.05 Grenze,serif}#wahl-aus img{width:112px;height:112px;object-fit:cover}#wahl-aus small{display:block;font:400 16px/1.3 "Alegreya Sans",sans-serif;color:var(--leise);margin-top:4px}
-.henni.gross{--h:176px;margin:-6px 0 34px}.henni.gross .blase{font-size:24px;max-width:420px}
-.leer .henni{margin-bottom:22px}.gl-kopf .henni{--h:132px;margin-top:30px}
-@media(min-width:761px){.titel{min-height:690px}}
-@media(min-width:761px) and (max-width:1050px){.reihe .blase{max-width:210px;font-size:18px}.reihe .henni{--h:120px}}
-@media(max-width:760px){
- .titeltext{top:26px;bottom:14px;justify-content:flex-start}.titel .unter{font-size:31px;margin-top:10px}.titel .worum{margin:12px 0 16px;font-size:18px}
- #henni-start{--h:116px;margin-top:auto}#henni-start .blase{font-size:18px;padding:9px 14px 11px}#henni-start .henni{gap:14px}
- .reihe{display:block;padding:0}.reihe .schild{margin-bottom:14px}.reihe .henni{--h:112px;margin:0 16px 18px;gap:16px}.reihe .blase{font-size:18.5px;padding:10px 14px 12px}
- .wahl .henni{--h:112px;gap:16px}.wahl .blase{font-size:19px}.wahl .knopf{flex:1 0 100%}
- .henni.gross{--h:124px;gap:16px;margin-bottom:28px}.henni.gross .blase{font-size:20px;padding:11px 15px 13px}}
-@media print{.henni.gross{--h:23mm;grid-column:1;grid-row:4;align-self:start;gap:3.5mm;margin:2mm 0 0}.henni.gross .blase{font-size:10.5pt;padding:2mm 2.5mm;border-width:.4mm;border-radius:3mm}.kopfbild{filter:none}.sagt .blase::before{width:3mm;height:3mm;left:-2mm;border-width:0 0 .4mm .4mm}}
+/* Strips: Henni und Socke */
+@font-face{font-family:"Patrick Hand";src:url(fonts/patrick-hand.woff2) format("woff2");font-display:swap}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0;padding:9px;background:#fff;max-width:var(--b,600px);width:100%;color:#141414}
+.bild{display:flex;flex-direction:column;justify-content:space-between;align-items:center;border:3px solid #141414;border-radius:3px 7px 4px 6px/6px 3px 7px 4px;padding:10px 9px 0;background:#f6d879}.denk{background:#a9cbe0}
+.bild img{width:min(100%,var(--f,190px));height:auto;margin-bottom:3px}
+.bild p,.gl-kopf .bild p,.titel .bild p{position:relative;max-width:none;width:100%;margin:0 0 15px;background:#fff;border:2.5px solid #141414;padding:8px 9px 9px;font:400 20px/1.16 "Patrick Hand","Comic Sans MS",cursive;text-align:center;text-wrap:balance}
+.rede p{border-radius:18px 15px 19px 14px/15px 18px 14px 19px}.denk p{border-radius:26px 30px 28px 24px/28px 24px 30px 26px}
+.rede p::after{content:"";position:absolute;left:40%;bottom:-11px;width:17px;height:17px;background:#fff;border:solid #141414;border-width:0 2.5px 2.5px 0;transform:skewX(28deg) rotate(45deg) scale(.8)}
+.denk p::before,.denk p::after{content:"";position:absolute;background:#fff;border:2.5px solid #141414;border-radius:50%}
+.denk p::before{left:43%;bottom:-11px;width:14px;height:12px}.denk p::after{left:52%;bottom:-19px;width:8px;height:7px}
+.titeltext{top:0;bottom:0;transform:none;display:flex;flex-direction:column;justify-content:center}
+.titel .unter{font:600 clamp(27px,2.7vw,40px)/1.05 Grenze,serif;margin:16px 0 0;color:var(--kruste)}.titel .worum{margin:18px 0 24px}
+.titel{height:min(720px,calc(100svh - 150px))}
+.wahl{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:24px clamp(24px,5vw,72px);align-items:center;padding:clamp(20px,3.5vw,44px) clamp(16px,4vw,48px);background:var(--dunst)}
+.wahl h2{font-size:clamp(32px,3.6vw,46px)}.wahl p{max-width:34em}.wahl-text>p{margin:10px 0 18px;font-size:19px}
+#wahl-aus a{display:flex;align-items:center;gap:16px;margin-top:20px;text-decoration:none;font:600 28px/1.05 Grenze,serif}#wahl-aus img{width:104px;height:104px;object-fit:cover}#wahl-aus small{display:block;font:400 16px/1.3 "Alegreya Sans",sans-serif;color:var(--leise);margin-top:4px}
+.reihe{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px clamp(16px,4vw,48px) 22px 0}.reihe .schild{flex:none}
+.reihe .strip{--b:440px;--f:128px;box-shadow:0 0 0 3px #141414}.reihe .bild p{font-size:18px}
+.strip.gross{--b:640px;box-shadow:0 0 0 1.5px var(--linie);margin:-4px 0 36px}.strip.gross .bild p{font-size:21px}
+.leer .strip{--b:460px;--f:130px;margin-bottom:22px}.gl-kopf .strip{--b:460px;--f:128px;margin-top:28px}.gl-kopf .bild p{font-size:18px}
+@media(min-width:761px){.titel{min-height:560px}}
+@media(max-width:1180px){.reihe{flex-wrap:wrap}.reihe .schild{flex:0 1 auto}.reihe .strip{margin-left:clamp(16px,4vw,48px)}.band .schild{margin-block:14px 0}}
+@media(max-width:900px){.wahl{grid-template-columns:1fr}}
+@media(max-width:760px){.titel{height:calc(100svh - 140px);min-height:500px}.titeltext{top:26px;bottom:auto;justify-content:flex-start}.titel .unter{font-size:25px;margin-top:10px}.titel .worum{margin:10px 0 16px;font-size:18px}
+ .strip,.strip.gross{gap:7px;padding:7px}.bild{padding:8px 7px 0}.bild p,.strip.gross .bild p,.reihe .bild p,.gl-kopf .bild p{font-size:17.5px;padding:7px 6px 8px}.wahl{padding:16px}.wahl .knopf{flex:1 1 44%;padding-inline:8px}
+ .reihe{display:block;padding:16px}.reihe .schild{margin:0 0 16px;max-width:none;display:block}.reihe .strip{margin:0}}
+@media print{.strip.gross{grid-column:1;grid-row:4;align-self:start;padding:0;gap:1.5mm;margin:2mm 0 0;box-shadow:none;--f:19mm}.bild{border-width:.4mm;padding:1.5mm 1.2mm 0}.strip.gross .bild p{font-size:9.6pt;padding:1mm;margin-bottom:3mm;border-width:.35mm;border-radius:2.5mm}.rede p::after,.denk p::before,.denk p::after{border-width:.35mm;scale:.6}.rede p::after{border-width:0 .35mm .35mm 0}}
+@media(max-width:760px){.titel img{width:150vw;right:-4vw}}

@@ -55,11 +55,11 @@ function zeichne(){
  $$('#chips .chip').forEach(c=>c.setAttribute('aria-pressed',fs.some(f=>f[0]===c.dataset.f)));
  $('#treffer').innerHTML=roh?'':`${da.length} ${da.length===1?'Rezept':'Rezepte'}${nurMerk?' gemerkt':''} <button data-leeren>Alle anzeigen</button>${nurMerk&&da.length&&speicherbar?'<button data-heft>Als Backheft speichern (PDF)</button>':''}`;
  $('#liste').innerHTML=roh?
-  `<nav class="kapitel" aria-label="Kapitel">${Object.entries(KAP).map(([k,v])=>`<a href="#kapitel-${k}"><img src="bilder/${v[2]}.jpg" alt="" width="680" height="680"><span>${v[0]}<small>${R.filter(r=>r.k===k).length} Rezepte</small></span></a>`).join('')}</nav><div class="wahl" id="wahl">${henni(['gruebel','s','Keine Ahnung, was du backen sollst? Frag mich. Ich hab immer recht.'])}<button class="knopf voll" data-wahl>Henni, such was aus!</button><div id="wahl-aus"></div></div><div class="vorweg"><h2>Vor dem ersten Laib</h2><div>${[['ansetzen','Sauerteig ansetzen'],['mehl','Mehl verstehen'],['handgriffe','Handgriffe'],['zeit','Zeit planen'],['pannen','Pannenhilfe']].map(x=>`<a href="#bs-${x[0]}">${x[1]}</a>`).join('')}<a href="#grundlagen">Ganze Backschule</a></div></div>`+
-  Object.entries(KAP).map(([k,v])=>`<section id="kapitel-${k}"><div class="band">${druck(k)}<div class="reihe"><div class="schild"><h2>${v[0]}</h2><p>${v[1]}</p></div>${henni(HENNI_KAP[k])}</div></div><div class="regal">${R.filter(r=>r.k===k).map((r,i)=>karte(r,!i)).join('')}</div></section>`).join('')
+  `<nav class="kapitel" aria-label="Kapitel">${Object.entries(KAP).map(([k,v])=>`<a href="#kapitel-${k}"><img src="bilder/${v[2]}.jpg" alt="" width="680" height="680"><span>${v[0]}<small>${R.filter(r=>r.k===k).length} Rezepte</small></span></a>`).join('')}</nav><div class="vorweg"><h2>Vor dem ersten Laib</h2><div>${[['ansetzen','Sauerteig ansetzen'],['mehl','Mehl verstehen'],['handgriffe','Handgriffe'],['zeit','Zeit planen'],['pannen','Pannenhilfe']].map(x=>`<a href="#bs-${x[0]}">${x[1]}</a>`).join('')}<a href="#grundlagen">Ganze Backschule</a></div></div>`+
+  Object.entries(KAP).map(([k,v])=>`<section id="kapitel-${k}"><div class="band">${druck(k)}<div class="reihe"><div class="schild"><h2>${v[0]}</h2><p>${v[1]}</p></div>${strip(HENNI_KAP[k])}</div></div><div class="regal">${R.filter(r=>r.k===k).map((r,i)=>karte(r,!i)).join('')}</div></section>`).join('')
   :da.length?`<div class="regal">${da.map(r=>karte(r)).join('')}</div>`
-  :nurMerk&&!merk.size?`<div class="leer">${henni(['skepsis','s','Gähnende Leere. Wie im Kühlschrank am Sonntagabend.'])}Noch nichts gemerkt. Tippe bei einem Rezept auf das Herz, dann findest du es hier wieder und kannst alle zusammen als Backheft speichern.<br><button class="knopf" data-leeren>Rezepte ansehen</button></div>`
-  :`<div class="leer">${henni(['zunge','s','Gibt’s nicht. Hab sogar unterm Sofa geguckt.'])}Dazu gibt es kein Rezept. Nimm einen Filter weg oder suche nach einer einzelnen Zutat.<br><button class="knopf" data-leeren>Alle Rezepte anzeigen</button></div>`;
+  :nurMerk&&!merk.size?`<div class="leer">${strip(HENNI_LEER)}Noch nichts gemerkt. Tippe bei einem Rezept auf das Herz, dann findest du es hier wieder und kannst alle zusammen als Backheft speichern.<br><button class="knopf" data-leeren>Rezepte ansehen</button></div>`
+  :`<div class="leer">${strip(HENNI_LEER)}Dazu gibt es kein Rezept. Nimm einen Filter weg oder suche nach einer einzelnen Zutat.<br><button class="knopf" data-leeren>Alle Rezepte anzeigen</button></div>`;
 }
 $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const f=FILTER.find(f=>f[0]===b.dataset.f);aktiv[f[1]]=aktiv[f[1]]===f[0]?null:f[0];zeichne();zuListe()};
 const zuListe=()=>{const y=$('#rezepte').getBoundingClientRect().top+scrollY-56;if(scrollY>y)scrollTo(0,y)};
@@ -103,7 +103,7 @@ function rezept(r){
  $('#rezept').innerHTML=`<div class="doppel"><div class="links"><div class="klebt"><a class="zurueck" href="#rezepte" data-zurueck>${icon('links')}Alle Rezepte</a><div class="foto"><img src="bilder/${r.id}.jpg" alt="${r.n}" width="680" height="680"></div><div class="kopftext"><h1>${r.n}</h1><p>${r.x}</p></div></div></div>
  <div class="rechts"><dl class="werte">${werte(r).map(w=>`<div>${icon(w[0])}<dt>${w[1]}</dt><dd>${w[2]}</dd></div>`).join('')}</dl>
  <div class="tun">${pdfKnopf(r)}${imKasten?'':`<button class="knopf" data-druck>${icon('druck')}Drucken</button>`}<button class="knopf" data-merk="${r.id}" aria-pressed="${merk.has(r.id)}">${icon('herz')}<span>${merk.has(r.id)?'Gemerkt':'Merken'}</span></button></div>
- ${henni(HENNI[r.id],'gross')}
+ ${strip(HENNI[r.id],'gross')}
  <div class="zeile"><h2>Zutaten</h2><div class="menge" role="group" aria-label="Menge">${[.5,1,1.5,2].map(f=>`<button data-f="${f}" aria-pressed="${f===1}">${bruch(f)}×</button>`).join('')}</div></div><div class="gruppen" id="zutaten"></div>
  <div class="zubereitung"><h2>Zubereitung</h2><div class="plan"><h3>Wann soll es losgehen?</h3><div class="planfeld"><select id="modus" aria-label="Bezugspunkt"><option value="start">Ich fange an</option><option value="ende">Fertig sein soll es</option></select><input type="datetime-local" id="zeit" step="900" aria-label="Datum und Uhrzeit"><button class="knopf" data-tag>Ohne Nachtschicht</button></div><p class="plansatz" id="plansatz" aria-live="polite"></p><div class="balken" aria-hidden="true">${r.s.map(s=>`<i class="${art(s)}" style="flex:${Math.sqrt(s[1]).toFixed(1)}"></i>`).join('')}</div><div class="legende"><span style="--f:var(--stark)">Hand anlegen</span><span style="--f:var(--linie)">Der Teig ruht</span><span style="--f:#c97a2b">Im Ofen oder in der Pfanne</span></div></div>
  <ol class="schritte">${r.s.map((s,j)=>`<li><button class="nr" aria-pressed="false" aria-label="Schritt ${j+1} erledigt">${j+1}</button><div><h3>${s[0]}</h3><p class="wann"><b class="druckfehlt"></b>${dauer(s[1])}</p><p>${s[2]}</p></div></li>`).join('')}</ol>
@@ -134,7 +134,7 @@ function weg(){
   if(zurueck){scrollTo(0,hoehe)}else{const z=h==='gemerkt'?$('#rezepte'):h&&h!=='start'?document.getElementById(h):null;z?z.scrollIntoView():scrollTo(0,0)}}
  zurueck=false;vorher=uebersicht?'liste':'seite';
 }
-let zurueck=false,letzte=0;
+let zurueck=false,letzte=0,wahlNr=0,stripNr=new Date().getDate();
 addEventListener('scroll',()=>{if(vorher==='liste'&&!$('#start').hidden)letzte=scrollY},{passive:true});
 if('scrollRestoration'in history)history.scrollRestoration='manual';
 addEventListener('popstate',()=>{});addEventListener('hashchange',weg);
@@ -144,7 +144,8 @@ document.addEventListener('click',async e=>{
  if(b=q('a[href="#'+location.hash.slice(1)+'"]')){if(location.hash){e.preventDefault();weg()}return}
  if(b=q('[data-merk]')){umschalten(b.dataset.merk);const an=merk.has(b.dataset.merk);b.setAttribute('aria-pressed',an);if($('span',b))$('span',b).textContent=an?'Gemerkt':'Merken';if(nurMerk&&!$('#start').hidden)zeichne();return}
  if(q('[data-leeren]'))return leeren();
- if(b=q('[data-wahl]')){let r;do r=R[Math.random()*R.length|0];while(b.dataset.wahl===r.id);b.dataset.wahl=r.id;b.textContent='Nö, was anderes!';const w=$('#wahl .henni');w.outerHTML=henni(['sieg','s',HENNI_WAHL[Math.random()*HENNI_WAHL.length|0]]);$('#wahl-aus').innerHTML=`<a href="#${r.id}"><img src="bilder/${r.id}.jpg" alt="" width="680" height="680"><span>${r.n}<small>${gesamt(summe(r))}, ${['','einfach','mittel','für Geübte'][r.l]}</small></span></a>`;return}
+ if(q('[data-strip]')){$('#tagesstrip').innerHTML=strip(HENNI_START[++stripNr%HENNI_START.length]);return}
+ if(b=q('[data-wahl]')){let r;do r=R[Math.random()*R.length|0];while(b.dataset.wahl===r.id);b.dataset.wahl=r.id;b.textContent='Nö, was anderes!';$('#tagesstrip').innerHTML=strip(HENNI_WAHL[wahlNr++%HENNI_WAHL.length]);$('#wahl-aus').innerHTML=`<a href="#${r.id}"><img src="bilder/${r.id}.jpg" alt="" width="680" height="680"><span>${r.n}<small>${gesamt(summe(r))}, ${['','einfach','mittel','für Geübte'][r.l]}</small></span></a>`;return}
  if(q('[data-druck]'))return print();
  const r=NACH[location.hash.slice(1)];
  if(b=q('.menge button')){FAKTOR=+b.dataset.f;$$('.menge button').forEach(x=>x.setAttribute('aria-pressed',x===b));return zutaten(r)}
@@ -152,6 +153,6 @@ document.addEventListener('click',async e=>{
  if(q('[data-tag]')){const p=plan.start<new Date()?viertel():plan.start;const n=guterStart(r,viertel());const k=nachts(r,n);plan.start=n;planen(r);return melde(k?`Ganz ohne Nacht geht es nicht. So bleibt es bei ${k===1?'einem Schritt':k+' Schritten'}.`:`Start ${tagUhr(n)}: alle Schritte liegen am Tag`)}
  if(b=q('[data-pdf],[data-heft]')){b.disabled=true;melde('PDF wird gesetzt …');try{const ok=await speicherePdf(b.dataset.pdf?[r]:[...merk].map(i=>NACH[i]),!b.dataset.pdf);if(ok)melde('PDF gespeichert')}catch(x){console.error(x);melde('Das PDF ließ sich nicht speichern. Bitte noch einmal versuchen.')}b.disabled=false}
 });
-$('#henni-start').innerHTML=henni(['grins','s',HENNI_START[new Date().getDate()%HENNI_START.length]]);
+$('#tagesstrip').innerHTML=strip(HENNI_START[stripNr%HENNI_START.length]);
 merkZahl();weg();
 }

@@ -122,7 +122,7 @@ function planen(r){
 }
 
 /* Wege */
-let hoehe=0,vorher='';
+let hoehe=0,vorher='',offen='';
 function weg(){
  const h=decodeURIComponent(location.hash.slice(1)),r=NACH[h],g=h==='grundlagen'||h.startsWith('bs-'),uebersicht=!r&&!g;
  if(vorher==='liste'&&!uebersicht)hoehe=letzte;
@@ -133,6 +133,7 @@ function weg(){
  else{const m=h==='gemerkt';if(m!==nurMerk||!$('#liste').innerHTML||vorher!=='liste'){nurMerk=m;if(m){aktiv={};such='';$('#suche').value=''}zeichne()}
   if(zurueck){scrollTo(0,hoehe)}else{const z=h==='gemerkt'?$('#rezepte'):h&&h!=='start'?document.getElementById(h):null;z?z.scrollIntoView():scrollTo(0,0)}}
  zurueck=false;vorher=uebersicht?'liste':'seite';
+ const seite=r?h:g?'schule':h==='gemerkt'?h:'start';if(seite!==offen){offen=seite;auftritt()}
 }
 let zurueck=false,letzte=0,wahlNr=0,stripNr=new Date().getDate();
 addEventListener('scroll',()=>{if(vorher==='liste'&&!$('#start').hidden)letzte=scrollY},{passive:true});

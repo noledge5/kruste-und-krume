@@ -127,3 +127,27 @@ const um=v=>{if(v.paused){delete v.dataset.halt;v.play().catch(()=>{})}else{v.da
 document.addEventListener('click',e=>{const v=e.target.closest('[data-film]');if(v)um(v)});
 document.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&e.target.matches?.('[data-film]')){e.preventDefault();um(e.target)}});
 }
+
+// Auftritt: Bei jedem Seitenaufruf laufen erst Henni, dann Socke ins Bild, grüßen und gehen wieder.
+{
+let lauf=0,buehne;const warte=ms=>new Promise(r=>setTimeout(r,ms));
+const B={h:['bilder/lauf-henni.webp','bilder/henni-winkt.webp'],s:['bilder/lauf-socke.webp','bilder/socke-sitz.webp']};
+const bereit=Promise.all([...B.h,...B.s].map(u=>{const i=new Image;i.src=u;return i.decode().catch(()=>{})}));
+async function gang(el,[geh,steh],start,nr,ruhig){
+ const img=el.querySelector('img'),weit=innerWidth,x=el.offsetLeft,b=el.offsetWidth,tempo=Math.max(170,weit*.3);
+ await warte(start);if(nr!==lauf)return;
+ const geht=(von,bis)=>{el.classList.remove('steht');img.src=geh;el.style.visibility='visible';return ruhig?null:el.animate([{transform:`translateX(${von}px)`},{transform:`translateX(${bis}px)`}],{duration:Math.abs(bis-von)/tempo*1000,fill:'forwards'}).finished.catch(()=>{})};
+ await geht(-x-b-20,0);if(nr!==lauf)return;
+ img.src=steh;el.classList.add('steht');
+ await warte(2900);if(nr!==lauf)return;
+ if(ruhig)return void(el.style.visibility='hidden');
+ await geht(0,weit-x+20);if(nr===lauf)el.style.visibility='hidden';
+}
+window.auftritt=async()=>{
+ const nr=++lauf;buehne?.remove();await bereit;if(nr!==lauf)return;
+ buehne=document.createElement('div');buehne.className='auftritt';buehne.setAttribute('aria-hidden','true');
+ buehne.innerHTML='<div class="gast henni"><p>Hallo Jürgen!</p><img alt=""></div><div class="gast socke"><p>Miau</p><img alt=""></div>';
+ document.body.append(buehne);const [h,s]=buehne.children,ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ await Promise.all([gang(h,B.h,300,nr,ruhig),gang(s,B.s,1500,nr,ruhig)]);if(nr===lauf)buehne.remove();
+};
+}

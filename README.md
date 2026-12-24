@@ -1,7 +1,7 @@
 # Kruste und Krume
 
 90 Brotrezepte als Webseite: 60 mit Sauerteig, 30 Klassiker.
-Mit Suche, Filtern, Mengenrechner, Zeitplan und gestaltetem A4-PDF je Rezept.
+Mit Suche, Filtern, Mengenrechner, Zeitplan und gestaltetem A4-PDF je Rezept. Die Texte der Backschule stehen in `schule.js`.
 
 Seite: https://noledge5.github.io/kruste-und-krume/
 

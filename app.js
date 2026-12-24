@@ -55,7 +55,7 @@ function zeichne(){
  $$('#chips .chip').forEach(c=>c.setAttribute('aria-pressed',fs.some(f=>f[0]===c.dataset.f)));
  $('#treffer').innerHTML=roh?'':`${da.length} ${da.length===1?'Rezept':'Rezepte'}${nurMerk?' gemerkt':''} <button data-leeren>Alle anzeigen</button>${nurMerk&&da.length&&speicherbar?'<button data-heft>Als Backheft speichern (PDF)</button>':''}`;
  $('#liste').innerHTML=roh?
-  `<nav class="kapitel" aria-label="Kapitel">${Object.entries(KAP).map(([k,v])=>`<a href="#kapitel-${k}"><img src="bilder/${v[2]}.jpg" alt="" width="680" height="680"><span>${v[0]}<small>${R.filter(r=>r.k===k).length} Rezepte</small></span></a>`).join('')}</nav>`+
+  `<nav class="kapitel" aria-label="Kapitel">${Object.entries(KAP).map(([k,v])=>`<a href="#kapitel-${k}"><img src="bilder/${v[2]}.jpg" alt="" width="680" height="680"><span>${v[0]}<small>${R.filter(r=>r.k===k).length} Rezepte</small></span></a>`).join('')}</nav><div class="vorweg"><h2>Vor dem ersten Laib</h2><div>${[['ansetzen','Sauerteig ansetzen'],['mehl','Mehl verstehen'],['handgriffe','Handgriffe'],['zeit','Zeit planen'],['pannen','Pannenhilfe']].map(x=>`<a href="#bs-${x[0]}">${x[1]}</a>`).join('')}<a href="#grundlagen">Ganze Backschule</a></div></div>`+
   Object.entries(KAP).map(([k,v])=>`<section id="kapitel-${k}"><div class="band">${druck(k)}<div><h2>${v[0]}</h2><p>${v[1]}</p></div></div><div class="regal">${R.filter(r=>r.k===k).map((r,i)=>karte(r,!i)).join('')}</div></section>`).join('')
   :da.length?`<div class="regal">${da.map(r=>karte(r)).join('')}</div>`
   :nurMerk&&!merk.size?`<div class="leer">Noch nichts gemerkt. Tippe bei einem Rezept auf das Herz, dann findest du es hier wieder und kannst alle zusammen als Backheft speichern.<br><button class="knopf" data-leeren>Rezepte ansehen</button></div>`
@@ -120,27 +120,15 @@ function planen(r){
  $$('.schritte .wann').forEach((w,i)=>{w.classList.toggle('nacht',nacht(t[i]));$('b',w).textContent=tagUhr(t[i])+' Uhr, '});
 }
 
-/* Grundlagen */
-function grundlagen(){
- $('#grundlagen-seite').innerHTML=`<header class="gl-kopf"><div><h1>Mehl, Wasser, fünf Tage</h1><p>Mehr brauchst du nicht für einen eigenen Sauerteig. Danach hält er bei guter Pflege ein Leben lang.</p></div><img src="bilder/g-starter.jpg" alt="Glas mit blubberndem Sauerteig" width="680" height="680"></header>
- <div class="gl"><section><h2>Sauerteig ansetzen</h2><p class="vor">Nimm Roggenvollkornmehl und lauwarmes Wasser. Am wohlsten fühlt sich der Ansatz bei 25 bis 28 °C, zum Beispiel im Ofen mit eingeschalteter Lampe.</p>
- <ol class="tage">${[['Tag 1','50 g Mehl und 50 g Wasser in einem sauberen Glas verrühren. Deckel nur auflegen.'],['Tag 2','Noch einmal je 50 g zugeben und umrühren. Erste Bläschen sind möglich.'],['Tag 3','50 g vom Ansatz behalten, mit je 50 g füttern. Der Geruch darf jetzt streng sein.'],['Tag 4','Genauso wie gestern. Oft passiert an diesem Tag wenig, das ist normal.'],['Tag 5','Wieder füttern. Verdoppelt er sich in 6 bis 8 Stunden und riecht mild säuerlich, ist er backbereit. Sonst zwei Tage weiterfüttern.']].map(t=>`<li><h3>${t[0]}</h3>${t[1]}</li>`).join('')}</ol></section>
- <section><h2>Auffrischen und aufheben</h2><p class="vor">Was du nach dem Ansetzen übrig behältst, heißt Anstellgut. Einmal pro Woche will es gefüttert werden, dazwischen schläft es im Kühlschrank.</p>
- <table><thead><tr><th>Wofür</th><th>Mischung</th><th>Danach</th></tr></thead><tbody><tr><td>Wöchentliche Pflege</td><td>10 g Anstellgut, 50 g Mehl, 50 g Wasser</td><td>Warm stellen, bis er sich fast verdoppelt hat, dann kühlen</td></tr><tr><td>Vor dem Backen</td><td>Wie im Rezept angegeben, mit Anstellgut, das höchstens drei Tage alt ist</td><td>Am Höhepunkt verwenden, bevor er zusammenfällt</td></tr><tr><td>Anderes Mehl</td><td>10 g Roggen-Anstellgut, 50 g Weizen- oder Dinkelmehl, 50 g Wasser</td><td>Zwei bis drei Mal wiederholen, dann ist er umgezüchtet</td></tr></tbody></table>
- <p class="vor" style="margin-top:22px">Nicht mehr verwenden bei Schimmel, also bei pelzigen, rosa oder orangen Stellen. Graue Flüssigkeit an der Oberfläche ist dagegen nur Hunger: abgießen oder einrühren und füttern.</p></section>
- <section><h2>Drei Handgriffe</h2><div class="griffe">${[['g-falten','Dehnen und falten','Mit nassen Händen eine Seite des Teigs hochziehen und zur Mitte legen. Schüssel drehen, viermal wiederholen. Das ersetzt langes Kneten.'],['g-gare','Reife erkennen','Mit bemehltem Finger leicht eindrücken. Kommt die Delle langsam zurück und bleibt ein wenig sichtbar, ist der Teig so weit.'],['g-schnitt','Einschneiden','Scharfe Klinge, ein entschlossener Schnitt, etwa einen Zentimeter tief. So bestimmst du, wo das Brot aufreißt.']].map(g=>`<div><img src="bilder/${g[0]}.jpg" alt="" width="680" height="680" loading="lazy"><h3>${g[1]}</h3><p>${g[2]}</p></div>`).join('')}</div></section>
- <section><h2>Kleines Wörterbuch</h2><dl class="worte">${[['Anstellgut','Der Rest reifer Sauerteig, mit dem der nächste angesetzt wird.'],['Stockgare','Die erste Ruhe, bei der der ganze Teig zusammen geht.'],['Stückgare','Die zweite Ruhe, wenn der Laib schon geformt ist.'],['Schwaden','Dampf im Ofen zu Beginn des Backens. Eine Tasse heißes Wasser in ein mit aufgeheiztes Blech gießen und die Tür sofort schließen. Handschuh tragen und Gesicht wegdrehen.'],['Rund wirken','Teig mit Spannung zur Kugel formen, bis die Oberfläche glatt ist.'],['Kochstück, Brühstück, Quellstück','Mehl, Flocken oder Saaten, die vorab Wasser aufnehmen. Das hält Brot lange frisch.'],['Trockenhefe statt frischer','Ein Drittel der angegebenen Menge reicht.'],['Kerntemperatur','Helle Brote sind bei etwa 96 °C fertig, Roggenbrote bei 98 °C, Süßes bei 92 °C.']].map(w=>`<div><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('')}</dl></section></div>`;
-}
-
 /* Wege */
 let hoehe=0,vorher='';
 function weg(){
- const h=decodeURIComponent(location.hash.slice(1)),r=NACH[h],g=h==='grundlagen',uebersicht=!r&&!g;
+ const h=decodeURIComponent(location.hash.slice(1)),r=NACH[h],g=h==='grundlagen'||h.startsWith('bs-'),uebersicht=!r&&!g;
  if(vorher==='liste'&&!uebersicht)hoehe=letzte;
  $('#start').hidden=!uebersicht;$('#rezept').hidden=!r;$('#grundlagen-seite').hidden=!g;$('.fuss').classList.toggle('eng',!!r);
- $$('.kopf nav a').forEach(a=>a.getAttribute('href')==='#'+(uebersicht&&h!=='gemerkt'?'rezepte':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- document.title=r?`${r.n} – Kruste und Krume`:'Kruste und Krume';
- if(r){rezept(r);scrollTo(0,0)}else if(g){grundlagen();scrollTo(0,0)}
+ $$('.kopf nav a').forEach(a=>a.getAttribute('href')==='#'+(g?'grundlagen':uebersicht&&h!=='gemerkt'?'rezepte':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=r?`${r.n} – Kruste und Krume`:g?'Backschule – Kruste und Krume':'Kruste und Krume';
+ if(r){rezept(r);scrollTo(0,0)}else if(g){const s=$('#grundlagen-seite');if(!s.innerHTML)zeigeSchule(s);const z=h==='grundlagen'?null:document.getElementById(h);z?z.scrollIntoView():scrollTo(0,0)}
  else{const m=h==='gemerkt';if(m!==nurMerk||!$('#liste').innerHTML||vorher!=='liste'){nurMerk=m;if(m){aktiv={};such='';$('#suche').value=''}zeichne()}
   if(zurueck){scrollTo(0,hoehe)}else{const z=h==='gemerkt'?$('#rezepte'):h&&h!=='start'?document.getElementById(h):null;z?z.scrollIntoView():scrollTo(0,0)}}
  zurueck=false;vorher=uebersicht?'liste':'seite';
